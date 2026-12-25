@@ -48,7 +48,7 @@ function dicasEssenciais(player) {
 }
 
 function todasTeclas(player) {
-  ;['title', 'm', 'r', 'arrows', 'l', 'b', 'j', 'ultimine', 'y', 'k', 'ftb'].forEach(k => player.tell(tr('gearlight.keys.' + k)))
+  ;['title', 'm', 'r', 'arrows', 'l', 'b', 'h', 'x', 'z', 'v', 'gadgets', 'j', 'ultimine', 'y', 'k', 'ftb'].forEach(k => player.tell(tr('gearlight.keys.' + k)))
 }
 
 PlayerEvents.loggedIn(event => {

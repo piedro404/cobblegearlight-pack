@@ -150,11 +150,11 @@ hash = "aa1d24892706d2fb7b0f61ca5be21337964384a12b2088062b6980326d07520b"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/en_us.json"
-hash = "87702002a95f2a3e94158560da81567d96ac41f91bf71245c5b627ebf3664225"
+hash = "3e41c40b2802fd05f8438c8ffe2ad1d0ccd18eff5b3bcbd36f919167528c3632"
 
 [[files]]
 file = "kubejs/assets/kubejs/lang/pt_br.json"
-hash = "557f61c5b240d860f09394b62d168bfae4a00d6c6c48bbffc07acfcf373b8ad8"
+hash = "16baf9b5a784b54c84d057f4a90146a6a609edd0763a124831e41483bb731276"
 
 [[files]]
 file = "kubejs/assets/kubejs/models/block/nucleo_gearlight.json"
@@ -294,7 +294,7 @@ hash = "d9d803c023104e24f2d6ac496980461e61c0f789bc4ea19d5662d3878b5d58c0"
 
 [[files]]
 file = "kubejs/server_scripts/boas_vindas_e_kit.js"
-hash = "739401d224594bae1baa1fcdc7e9e27c80dfbe8420ca3a7f647839f9055827a2"
+hash = "3caaa4a06293e546ccff28f3095178072a9d7de382a19dd8f1858559a7e0b588"
 
 [[files]]
 file = "kubejs/server_scripts/nucleo_gearlight_receitas.js"
