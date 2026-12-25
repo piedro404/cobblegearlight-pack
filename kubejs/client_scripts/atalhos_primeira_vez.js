@@ -34,16 +34,51 @@ const TECLAS_GEARLIGHT = {
   "key.mekanism.feet_mode": "key.keyboard.unknown",
   "key.mekanism.key_hud": "key.keyboard.unknown",
   "key.easy_villagers.pick_up": "key.keyboard.unknown",
-  "accessories.key.open_accessories_screen": "key.keyboard.unknown",
+  "accessories.key.open_accessories_screen": "key.keyboard.h",
   "key.kubejs.kubedex": "key.keyboard.unknown",
   "key.effortlessbuilding.undo.desc": "key.keyboard.z:CONTROL",
   "key.effortlessbuilding.redo.desc": "key.keyboard.y:CONTROL",
-  "key.cobblemon-battle-extras.battle_logs": "key.keyboard.unknown"
+  "key.cobblemon-battle-extras.battle_logs": "key.keyboard.unknown",
+  "key.cobblemon_smartphone.scanner": "key.keyboard.v"
 }
 
 const $GL_Input = Java.loadClass('com.mojang.blaze3d.platform.InputConstants')
 const $GL_Mod = Java.loadClass('net.neoforged.neoforge.client.settings.KeyModifier')
 const $GL_KeyMapping = Java.loadClass('net.minecraft.client.KeyMapping')
+
+// v7 (1.0.3): so as correcoes novas, para quem ja passou pelo v6 nao perder as proprias teclas
+const MARCA_GEARLIGHT_V7 = 'kubejs/config/gearlight_teclas_v7.json'
+const TECLAS_GEARLIGHT_V7 = {
+  "accessories.key.open_accessories_screen": "key.keyboard.h",   // tela de acessorios: mochila nas costas
+  "key.cobblemon_smartphone.scanner": "key.keyboard.v"            // C conflitava com o Modular Routers
+}
+
+function gearlightAplicar(tabela, marca) {
+  if (JsonIO.read(marca)) return
+  try {
+    let mapeamentos = Client.options.keyMappings
+    let aplicados = 0
+    for (let i = 0; i < mapeamentos.length; i++) {
+      let km = mapeamentos[i]
+      let alvo = tabela[String(km.getName())]
+      if (!alvo) continue
+      let partes = alvo.split(':')
+      let mod = partes.length > 1 ? $GL_Mod.valueFromString(partes[1]) : $GL_Mod.NONE
+      km.setKeyModifierAndCode(mod, $GL_Input.getKey(partes[0]))
+      aplicados++
+    }
+    $GL_KeyMapping.resetMapping()
+    Client.options.save()
+    JsonIO.write(marca, { aplicados: aplicados })
+    console.info('Gearlight: ' + aplicados + ' atalhos aplicados (' + marca + ')')
+  } catch (e) {
+    console.error('Gearlight: falha ao aplicar atalhos: ' + e)
+  }
+}
+
+ClientEvents.loggedIn(event => {
+  gearlightAplicar(TECLAS_GEARLIGHT_V7, MARCA_GEARLIGHT_V7)
+})
 
 ClientEvents.loggedIn(event => {
   if (JsonIO.read(MARCA_GEARLIGHT)) return

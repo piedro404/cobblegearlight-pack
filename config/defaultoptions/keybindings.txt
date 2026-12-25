@@ -58,7 +58,7 @@ key_key.silentgear.cycle.back:key.keyboard.unknown:
 key_key.silentgear.cycle.next:key.keyboard.unknown:
 key_key.silentgear.openItem:key.keyboard.unknown:
 key_key.easy_villagers.pick_up:key.keyboard.unknown:
-key_accessories.key.open_accessories_screen:key.keyboard.unknown:
+key_accessories.key.open_accessories_screen:key.keyboard.h:
 key_create.keyinfo.toolmenu:key.keyboard.left.alt:
 key_create.keyinfo.toolbelt:key.keyboard.left.alt:
 key_key.jade.config:key.keyboard.keypad.0:
@@ -76,3 +76,4 @@ key_iris.keybind.toggleShaders:key.keyboard.f6:
 key_key.pokebike.headlight:key.keyboard.o:ALT
 key_key.toms_storage.open_terminal:key.keyboard.unknown:
 key_crafting_on_a_stick.key.open_curios:key.keyboard.unknown:
+key_key.cobblemon_smartphone.scanner:key.keyboard.v:

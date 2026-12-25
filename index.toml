@@ -18,7 +18,7 @@ hash = "759fe14531a44d8479b6435faf23cabf6eaaea676ef250de086b8862b5f7bcba"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "1171301348c29427022515afb18d8dd63f0daa65e7316b7c372f0aef3a050579"
+hash = "1aaf4345ca5b889606eebb4e6ce52cde38436c5f587a3b6b5fc1e43632deb91e"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
@@ -250,7 +250,7 @@ hash = "4e554c7e2440329f36054b25e13f3c707efa2e22a0764b9a5a0d03c860280f5c"
 
 [[files]]
 file = "kubejs/client_scripts/atalhos_primeira_vez.js"
-hash = "b577ed2df791c3e35014fa927d2495d1afe293d1cae1d9caea3db0f52fcb7d08"
+hash = "cef8c643d88311b9dcb4af1ee4f941d46162aceda5e104cce33acfd5d3980869"
 
 [[files]]
 file = "kubejs/data/createmonballsoverhaul/recipe/sequenced_assembly/ball_lids/ancient_origin_ball_lid.json"
