@@ -75,5 +75,7 @@ key_key.diorama.waypoints:key.keyboard.unknown:
 key_iris.keybind.toggleShaders:key.keyboard.f6:
 key_key.pokebike.headlight:key.keyboard.o:ALT
 key_key.toms_storage.open_terminal:key.keyboard.unknown:
-key_crafting_on_a_stick.key.open_curios:key.keyboard.unknown:
+key_crafting_on_a_stick.key.open_curios:key.keyboard.x:
 key_key.cobblemon_smartphone.scanner:key.keyboard.v:
+key_key.ae2.wireless_terminal:key.keyboard.z:
+key_key.ae2.wireless_pattern_encoding_terminal:key.keyboard.z:ALT

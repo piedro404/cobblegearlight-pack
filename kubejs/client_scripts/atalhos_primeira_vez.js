@@ -21,7 +21,7 @@ const TECLAS_GEARLIGHT = {
   "key.diorama.open_map": "key.keyboard.j",
   "key.pokebike.headlight": "key.keyboard.o:ALT",
   "key.toms_storage.open_terminal": "key.keyboard.unknown",
-  "crafting_on_a_stick.key.open_curios": "key.keyboard.unknown",
+  "crafting_on_a_stick.key.open_curios": "key.keyboard.x",
   "iris.keybind.toggleShaders": "key.keyboard.f6",
   "key.diorama.new_waypoint": "key.keyboard.b:ALT",
   "key.diorama.waypoints": "key.keyboard.unknown",
@@ -39,7 +39,9 @@ const TECLAS_GEARLIGHT = {
   "key.effortlessbuilding.undo.desc": "key.keyboard.z:CONTROL",
   "key.effortlessbuilding.redo.desc": "key.keyboard.y:CONTROL",
   "key.cobblemon-battle-extras.battle_logs": "key.keyboard.unknown",
-  "key.cobblemon_smartphone.scanner": "key.keyboard.v"
+  "key.cobblemon_smartphone.scanner": "key.keyboard.v",
+  "key.ae2.wireless_terminal": "key.keyboard.z",
+  "key.ae2.wireless_pattern_encoding_terminal": "key.keyboard.z:ALT"
 }
 
 const $GL_Input = Java.loadClass('com.mojang.blaze3d.platform.InputConstants')
@@ -50,7 +52,10 @@ const $GL_KeyMapping = Java.loadClass('net.minecraft.client.KeyMapping')
 const MARCA_GEARLIGHT_V7 = 'kubejs/config/gearlight_teclas_v7.json'
 const TECLAS_GEARLIGHT_V7 = {
   "accessories.key.open_accessories_screen": "key.keyboard.h",   // tela de acessorios: mochila nas costas
-  "key.cobblemon_smartphone.scanner": "key.keyboard.v"            // C conflitava com o Modular Routers
+  "key.cobblemon_smartphone.scanner": "key.keyboard.v",           // C conflitava com o Modular Routers
+  "crafting_on_a_stick.key.open_curios": "key.keyboard.x",        // bancada de bolso (no slot de acessorio)
+  "key.ae2.wireless_terminal": "key.keyboard.z",                  // terminal sem fio do AE2
+  "key.ae2.wireless_pattern_encoding_terminal": "key.keyboard.z:ALT"
 }
 
 function gearlightAplicar(tabela, marca) {
