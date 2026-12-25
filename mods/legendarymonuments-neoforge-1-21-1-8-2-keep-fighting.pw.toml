@@ -1,0 +1,8 @@
+name = "legendarymonuments-neoforge-1.21.1-8.2-Keep-Fighting"
+filename = "legendarymonuments-neoforge-1.21.1-8.2-Keep-Fighting.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/m6RyHSbV/versions/oRFso4Pk/legendarymonuments-neoforge-1.21.1-8.2-Keep-Fighting.jar"
+hash-format = "sha1"
+hash = "8c3a6110ef5356e39b8647f6e8ddd6bc53915644"

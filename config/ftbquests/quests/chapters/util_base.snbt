@@ -1,0 +1,350 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "util_base"
+	group: "79938D146663B5A8"
+	icon: {
+		id: "sophisticatedbackpacks:backpack"
+	}
+	id: "10CD57CC101B33AE"
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "functionalstorage:oak_1"
+			}
+			id: "1FAD1666ECE16BA9"
+			rewards: [{
+				id: "3795514304018161"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "57F0A8A9720DFF9C"
+				count: 4
+				item: {
+					count: 1
+					id: "functionalstorage:oak_1"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1FAD1666ECE16BA9"]
+			icon: {
+				id: "functionalstorage:storage_controller"
+			}
+			id: "1AECB7A267DAEF8C"
+			rewards: [{
+				id: "1BAACACA452B4FD4"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "16BE2507854EC027"
+				item: {
+					count: 1
+					id: "functionalstorage:storage_controller"
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1FAD1666ECE16BA9"]
+			icon: {
+				id: "enderstorage:ender_chest"
+			}
+			id: "3A92010D8BC44441"
+			rewards: [{
+				id: "344703647EF2993D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3242F9BF03CAEDEF"
+				item: {
+					count: 1
+					id: "enderstorage:ender_chest"
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3A92010D8BC44441"]
+			icon: {
+				id: "sophisticatedbackpacks:gold_backpack"
+			}
+			id: "1571BD2119876479"
+			rewards: [{
+				id: "73C2D2A7667F03E2"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "127E06C6305B7EBC"
+				item: {
+					count: 1
+					id: "sophisticatedbackpacks:gold_backpack"
+				}
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1571BD2119876479"]
+			icon: {
+				id: "sophisticatedbackpacks:pickup_upgrade"
+			}
+			id: "1D7FC4C4B7F881E2"
+			rewards: [{
+				id: "345A8294169DC86E"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "5B431682C02579AF"
+				item: {
+					count: 1
+					id: "sophisticatedbackpacks:pickup_upgrade"
+				}
+				type: "item"
+			}]
+			x: 4.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["1AECB7A267DAEF8C"]
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "52E20FBB417F582A"
+			rewards: [{
+				id: "5804CBEF97EBCAA3"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "326F41640EFE4249"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			icon: {
+				id: "trashcans:item_trash_can"
+			}
+			id: "516B382C8EA9D0FB"
+			rewards: [{
+				id: "7DC3C8257A44E076"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "55644C279F6B3AAF"
+				item: {
+					count: 1
+					id: "trashcans:item_trash_can"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "530C20371ADC9B90"
+			rewards: [{
+				id: "3F4B22083CFCCF3D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "5A9AD683B57C55C8"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["530C20371ADC9B90"]
+			icon: {
+				id: "minecraft:wheat"
+			}
+			id: "1A3202E236A1D913"
+			rewards: [{
+				id: "3B8CD3A61889795B"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "13B80840DC236076"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "minecraft:brewing_stand"
+			}
+			id: "11789B93FEB450C5"
+			rewards: [{
+				id: "7AF4C653EC691117"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7D1236665FF13B07"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			icon: {
+				id: "minecraft:leather_chestplate"
+			}
+			id: "10754ACC052DCE18"
+			rewards: [{
+				id: "5A3A81253FBBF81D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "748AEE91C9EEE948"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 6.5d
+		}
+		{
+			icon: {
+				id: "crafting_on_a_stick:crafting_table"
+			}
+			id: "1985013C4A18C293"
+			rewards: [{
+				id: "38E443976A650E0E"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "14B15F8073C18B11"
+				item: {
+					count: 1
+					id: "crafting_on_a_stick:crafting_table"
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: 6.5d
+		}
+		{
+			icon: {
+				id: "cobblegengalore:block_gen_copper"
+			}
+			id: "145346E0C38C35B4"
+			rewards: [{
+				id: "72A9B88C864C3EFC"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3AA18B462BB71B67"
+				item: {
+					count: 1
+					id: "cobblegengalore:block_gen_copper"
+				}
+				type: "item"
+			}]
+			x: 18.0d
+			y: 6.5d
+		}
+		{
+			icon: {
+				id: "comforts:sleeping_bag_white"
+			}
+			id: "125DF08D1E5D11E3"
+			rewards: [{
+				id: "399DDBCB5B37CE72"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1291A9FE0CD319CC"
+				item: {
+					count: 1
+					id: "comforts:sleeping_bag_white"
+				}
+				type: "item"
+			}]
+			x: 20.0d
+			y: 6.5d
+		}
+		{
+			icon: {
+				id: "toms_storage:storage_terminal"
+			}
+			id: "314FE1011230EDC0"
+			rewards: [{
+				id: "3CBFC2EECE1004AF"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "349122D5BF0BB33C"
+				item: {
+					count: 1
+					id: "toms_storage:storage_terminal"
+				}
+				type: "item"
+			}]
+			x: 14.0d
+			y: 6.5d
+		}
+		{
+			icon: {
+				id: "minecraft:note_block"
+			}
+			id: "173BB0AE463CA032"
+			rewards: [{
+				id: "5F8D6EB394C21327"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "17D98CE4EB216323"
+				type: "checkmark"
+			}]
+			x: 12.0d
+			y: 6.5d
+		}
+	]
+}

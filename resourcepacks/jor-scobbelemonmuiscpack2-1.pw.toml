@@ -1,0 +1,8 @@
+name = "jor'sCobbelemonMuiscPack2.1"
+filename = "jor'sCobbelemonMuiscPack2.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/8Ly9MKJa/versions/JgH8a30Q/jor%27sCobbelemonMuiscPack2.1.zip"
+hash-format = "sha1"
+hash = "2689e761e848da9ac858333a728423a30c13b8ea"

@@ -1,0 +1,8 @@
+name = "ae2jeiintegration-1.2.1"
+filename = "ae2jeiintegration-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/piedro404/cobblegearlight-pack/main/files/mods/ae2jeiintegration-1.2.1.jar"
+hash-format = "sha256"
+hash = "2989c5d762d3f14a58b4db6519daaff81e719dff3445a2b39328948ac23e548b"

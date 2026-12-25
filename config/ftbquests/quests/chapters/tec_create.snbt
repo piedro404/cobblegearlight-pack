@@ -1,0 +1,319 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "tec_create"
+	group: "135FA8C8A5C2F2B7"
+	icon: {
+		id: "create:cogwheel"
+	}
+	id: "785218F60732C2D6"
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "create:andesite_alloy"
+			}
+			id: "505967A3ED5938E7"
+			rewards: [{
+				id: "32FBA6FD604A2624"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "5D1552CE55A03230"
+				count: 16
+				item: {
+					count: 1
+					id: "create:andesite_alloy"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["505967A3ED5938E7"]
+			icon: {
+				id: "create:cogwheel"
+			}
+			id: "559DFAB74C2E8C1F"
+			rewards: [{
+				id: "14B18C953C8916C2"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "37C074BBAC1588B2"
+				count: 8
+				item: {
+					count: 1
+					id: "create:cogwheel"
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["559DFAB74C2E8C1F"]
+			icon: {
+				id: "create:mechanical_press"
+			}
+			id: "78789D8CB0EB181A"
+			rewards: [{
+				id: "7295EB30E41E7C10"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "5994BC5DFF16A5A5"
+				item: {
+					count: 1
+					id: "create:mechanical_press"
+				}
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["559DFAB74C2E8C1F"]
+			icon: {
+				id: "create:mechanical_mixer"
+			}
+			id: "5889D30FF183B3F7"
+			rewards: [{
+				id: "78338FDDC22E67F4"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3786C14B5B0BE24A"
+				item: {
+					count: 1
+					id: "create:mechanical_mixer"
+				}
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5889D30FF183B3F7"]
+			icon: {
+				id: "create:brass_ingot"
+			}
+			id: "192BAE9F564F9C55"
+			rewards: [{
+				id: "35C56E7A9668BB07"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "14254E05FA98B08F"
+				count: 16
+				item: {
+					count: 1
+					id: "create:brass_ingot"
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["192BAE9F564F9C55", "78789D8CB0EB181A"]
+			icon: {
+				id: "create:precision_mechanism"
+			}
+			id: "3DEF610B6CDF1239"
+			rewards: [{
+				id: "5E954AAA59737F3F"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1C24112F3E797FC6"
+				item: {
+					count: 1
+					id: "create:precision_mechanism"
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3DEF610B6CDF1239"]
+			icon: {
+				id: "create:mechanical_crafter"
+			}
+			id: "7430B7F100C466DA"
+			rewards: [{
+				id: "1F458EAFCDE7B22E"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "558A8069C072D882"
+				count: 9
+				item: {
+					count: 1
+					id: "create:mechanical_crafter"
+				}
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["192BAE9F564F9C55"]
+			icon: {
+				id: "create:crushing_wheel"
+			}
+			id: "3553893813158149"
+			rewards: [{
+				id: "591C572F8603A0E8"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3E2D45245A4A8678"
+				count: 2
+				item: {
+					count: 1
+					id: "create:crushing_wheel"
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["192BAE9F564F9C55"]
+			icon: {
+				id: "create:deployer"
+			}
+			id: "3F47D95F14025CF1"
+			rewards: [{
+				id: "7FA0EE00FC3FE7AD"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "72C525732E65C45B"
+				item: {
+					count: 1
+					id: "create:deployer"
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["559DFAB74C2E8C1F"]
+			icon: {
+				id: "create:mechanical_drill"
+			}
+			id: "5AA4199EF6DE81BE"
+			rewards: [{
+				id: "174C988E5C17401D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "372C28A1BDABB3EA"
+				item: {
+					count: 1
+					id: "create:mechanical_drill"
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["3DEF610B6CDF1239"]
+			icon: {
+				id: "create:track_station"
+			}
+			id: "78A9207C8536FA51"
+			rewards: [{
+				id: "5B98886DC31780FF"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7EFBA12F376954CF"
+				item: {
+					count: 1
+					id: "create:track_station"
+				}
+				type: "item"
+			}]
+			x: 10.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["559DFAB74C2E8C1F"]
+			icon: {
+				id: "create:goggles"
+			}
+			id: "3E4099A611BA2340"
+			rewards: [{
+				id: "11ED77874C815622"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1A253D0370A8C0BE"
+				item: {
+					count: 1
+					id: "create:goggles"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["559DFAB74C2E8C1F"]
+			icon: {
+				id: "create:belt_connector"
+			}
+			id: "596DF8F0CB6C0D9A"
+			rewards: [{
+				id: "3B7B30EB82FC7E35"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3840DF61F68FC4F4"
+				count: 4
+				item: {
+					count: 1
+					id: "create:belt_connector"
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+	]
+}

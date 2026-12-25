@@ -1,0 +1,8 @@
+name = "Cobblemon Interface v1.6.0"
+filename = "Cobblemon Interface v1.6.0.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/gfiYlQU0/versions/8SjyMuZO/Cobblemon%20Interface%20v1.6.0.zip"
+hash-format = "sha1"
+hash = "f91aa128e036b579fc687e55f9b9a240e3fbf65a"

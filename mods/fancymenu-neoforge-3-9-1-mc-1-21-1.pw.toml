@@ -1,0 +1,8 @@
+name = "fancymenu_neoforge_3.9.1_MC_1.21.1"
+filename = "fancymenu_neoforge_3.9.1_MC_1.21.1.jar"
+side = "client"
+
+[download]
+url = "https://raw.githubusercontent.com/piedro404/cobblegearlight-pack/main/files/mods/fancymenu_neoforge_3.9.1_MC_1.21.1.jar"
+hash-format = "sha256"
+hash = "08a22204eaf6505f278ca4cc54f26e011503fef2b0f68d781e67a94ed849ccd5"

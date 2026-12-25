@@ -1,0 +1,8 @@
+name = "accessories_compat_layer-neoforge-0.1.13+1.21.1"
+filename = "accessories_compat_layer-neoforge-0.1.13+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ySnjMzLg/versions/UB8bxpVn/accessories_compat_layer-neoforge-0.1.13%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "87032a586140cded332c0240a4aed13b50f28a44"

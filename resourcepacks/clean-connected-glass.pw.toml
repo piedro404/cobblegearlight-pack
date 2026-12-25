@@ -1,0 +1,8 @@
+name = "Clean-Connected-Glass"
+filename = "Clean-Connected-Glass.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/dIyWZMgP/versions/xvJ7iBOr/Clean%20Connected%20Glass%20%5B1.20-26.x%5D.zip"
+hash-format = "sha1"
+hash = "c9ba6b65d840057ddac7f3e8acb214ea5c318040"

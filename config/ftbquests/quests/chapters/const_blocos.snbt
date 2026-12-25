@@ -1,0 +1,103 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "const_blocos"
+	group: "54ECFB02E018FC0F"
+	icon: {
+		id: "minecraft:stone_bricks"
+	}
+	id: "3B4D0FB955F7AE83"
+	order_index: 1
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "copycats:copycat_block"
+			}
+			id: "3A37369FC22AFB46"
+			rewards: [{
+				id: "3A8F30FC427F1604"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "394F073BED382BF3"
+				count: 4
+				item: {
+					count: 1
+					id: "copycats:copycat_block"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3A37369FC22AFB46"]
+			icon: {
+				id: "create:copycat_panel"
+			}
+			id: "3A45BF73DD8A9D13"
+			rewards: [{
+				id: "18C1A2D121FFCB5D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1701DB813FCFEBED"
+				count: 4
+				item: {
+					count: 1
+					id: "create:copycat_panel"
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3A37369FC22AFB46"]
+			icon: {
+				id: "rechiseled:chisel"
+			}
+			id: "7C5C46F626B2192E"
+			rewards: [{
+				id: "5AB0FCA467B88D47"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "55290A7DE753117A"
+				item: {
+					count: 1
+					id: "rechiseled:chisel"
+				}
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			icon: {
+				id: "minecraft:lantern"
+			}
+			id: "3E85594EE451FAA9"
+			rewards: [{
+				id: "7321B85255A7CC3A"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3075E10774F432A8"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: 2.0d
+		}
+	]
+}

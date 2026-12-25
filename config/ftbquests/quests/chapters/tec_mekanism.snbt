@@ -1,0 +1,348 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "tec_mekanism"
+	group: "135FA8C8A5C2F2B7"
+	icon: {
+		id: "mekanism:steel_casing"
+	}
+	id: "7F12CDAC03CC7766"
+	order_index: 1
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "mekanism:metallurgic_infuser"
+			}
+			id: "378E8E42F2F3CB8B"
+			rewards: [{
+				id: "73255C4C29B0C161"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "516A59F973C963E7"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["378E8E42F2F3CB8B"]
+			icon: {
+				id: "mekanism:metallurgic_infuser"
+			}
+			id: "72DDF0DF180FFB9C"
+			rewards: [{
+				id: "5D55E33F71F397FE"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "384B2AF84DE49C13"
+				item: {
+					count: 1
+					id: "mekanism:metallurgic_infuser"
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["72DDF0DF180FFB9C"]
+			icon: {
+				id: "mekanism:steel_casing"
+			}
+			id: "7C1C2976D540DB42"
+			rewards: [{
+				id: "1CE15353A2377506"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3192E2DC720114C8"
+				count: 4
+				item: {
+					count: 1
+					id: "mekanism:steel_casing"
+				}
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C1C2976D540DB42"]
+			icon: {
+				id: "mekanism:enrichment_chamber"
+			}
+			id: "3BEEE2DA05342FED"
+			rewards: [{
+				id: "3DBE408FC54817F2"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7756827078D51569"
+				item: {
+					count: 1
+					id: "mekanism:enrichment_chamber"
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7C1C2976D540DB42"]
+			icon: {
+				id: "mekanism:electrolytic_separator"
+			}
+			id: "747217FB28C9EFDE"
+			rewards: [{
+				id: "527F335B91E84600"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7F44B5209F2914C3"
+				type: "checkmark"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3BEEE2DA05342FED"]
+			icon: {
+				id: "mekanism:digital_miner"
+			}
+			id: "5071D387361AB164"
+			rewards: [{
+				id: "186EC80AFE51644C"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "5AB3E62F8636E2D9"
+				item: {
+					count: 1
+					id: "mekanism:digital_miner"
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["747217FB28C9EFDE", "5071D387361AB164"]
+			icon: {
+				id: "mekanism:pellet_antimatter"
+			}
+			id: "7388E00D59AFF367"
+			rewards: [{
+				id: "196552C597F54D15"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "3782B0A9BCF5A41E"
+				item: {
+					count: 1
+					id: "mekanism:pellet_antimatter"
+				}
+				type: "item"
+			}]
+			x: 10.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7C1C2976D540DB42"]
+			icon: {
+				id: "mekanism:quantum_entangloporter"
+			}
+			id: "12A71ED3B943B883"
+			rewards: [{
+				id: "12F81A915E7115BD"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "57774D8F5B6B4389"
+				item: {
+					count: 1
+					id: "mekanism:quantum_entangloporter"
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["12A71ED3B943B883"]
+			icon: {
+				id: "mekanism:ultimate_control_circuit"
+			}
+			id: "3B6EE56450CA9D4E"
+			rewards: [{
+				id: "1346F38A3EE11791"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7F3DD449E765D1D9"
+				type: "checkmark"
+			}]
+			x: 8.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["378E8E42F2F3CB8B"]
+			icon: {
+				id: "mekanismtools:diamond_paxel"
+			}
+			id: "515261D8B12A1A62"
+			rewards: [{
+				id: "31F7F46154BFCD6C"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "724E6C99C4AFBD2C"
+				item: {
+					count: 1
+					id: "mekanismtools:diamond_paxel"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["515261D8B12A1A62", "747217FB28C9EFDE"]
+			icon: {
+				id: "mekanism:meka_tool"
+			}
+			id: "5FDD21ADD40063D9"
+			rewards: [{
+				id: "5E62B516E4743AF0"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "12848B7FDDFEEFCE"
+				item: {
+					count: 1
+					id: "mekanism:meka_tool"
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3BEEE2DA05342FED"]
+			icon: {
+				id: "mekanism:purification_chamber"
+			}
+			id: "52577E879BA19E5F"
+			rewards: [{
+				id: "59B7503AA3050DD0"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "51A285403E0CF341"
+				item: {
+					count: 1
+					id: "mekanism:purification_chamber"
+				}
+				type: "item"
+			}]
+			x: 4.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["52577E879BA19E5F"]
+			icon: {
+				id: "mekanism:chemical_injection_chamber"
+			}
+			id: "7D0F6F088F151C72"
+			rewards: [{
+				id: "5166B294A67938AE"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1F2E975A76FE50B3"
+				item: {
+					count: 1
+					id: "mekanism:chemical_injection_chamber"
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["7D0F6F088F151C72"]
+			icon: {
+				id: "mekanism:chemical_dissolution_chamber"
+			}
+			id: "33122C729905DE6A"
+			rewards: [{
+				id: "1E19EC8F995ED8A7"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "123648C1C22CB18A"
+				item: {
+					count: 1
+					id: "mekanism:chemical_dissolution_chamber"
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["3BEEE2DA05342FED"]
+			icon: {
+				id: "mekanism:basic_tier_installer"
+			}
+			id: "72168E9F5CD57B41"
+			rewards: [{
+				id: "3C987E270333D741"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7AC08716453B74C8"
+				item: {
+					count: 1
+					id: "mekanism:basic_tier_installer"
+				}
+				type: "item"
+			}]
+			x: 4.0d
+			y: 6.0d
+		}
+	]
+}

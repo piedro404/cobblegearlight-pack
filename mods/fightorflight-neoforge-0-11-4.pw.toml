@@ -1,0 +1,8 @@
+name = "fightorflight-neoforge-0.11.4"
+filename = "fightorflight-neoforge-0.11.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cTdIg5HZ/versions/JjFTNeja/fightorflight-neoforge-0.11.4.jar"
+hash-format = "sha1"
+hash = "39253dbd91372b0939e633bd02a6862172533428"

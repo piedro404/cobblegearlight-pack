@@ -1,0 +1,8 @@
+name = "Hoenn&BeyondReactiveMusic1.0.1"
+filename = "Hoenn&BeyondReactiveMusic1.0.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/I2BPtobQ/versions/5jqeH5zi/Hoenn%26BeyondReactiveMusic1.0.1.zip"
+hash-format = "sha1"
+hash = "e98f7268a20abbcd64b0e3179c7ce8e05f5d328e"

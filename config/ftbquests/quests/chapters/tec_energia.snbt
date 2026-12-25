@@ -1,0 +1,176 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "tec_energia"
+	group: "135FA8C8A5C2F2B7"
+	icon: {
+		id: "powah:energizing_orb"
+	}
+	id: "11D16046F7E36A1D"
+	order_index: 3
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "ironfurnaces:iron_furnace"
+			}
+			id: "517BCA960FB44105"
+			rewards: [{
+				id: "3F547DF0AF14F734"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3304E7D437EC748B"
+				item: {
+					count: 1
+					id: "ironfurnaces:iron_furnace"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["517BCA960FB44105"]
+			icon: {
+				id: "pipez:item_pipe"
+			}
+			id: "1118D69DFD4DE423"
+			rewards: [{
+				id: "37030BB3F9B3B43A"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7CBFC7F1B0304E77"
+				count: 8
+				item: {
+					count: 1
+					id: "pipez:item_pipe"
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["517BCA960FB44105"]
+			icon: {
+				id: "powah:energizing_orb"
+			}
+			id: "186D573705DA56D5"
+			rewards: [{
+				id: "1D96F2A38B8FA5F8"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7225F88D111C96F6"
+				item: {
+					count: 1
+					id: "powah:energizing_orb"
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["186D573705DA56D5"]
+			icon: {
+				id: "powah:crystal_nitro"
+			}
+			id: "5E2AE7336D38DE43"
+			rewards: [{
+				id: "1937C1A07057B1AC"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "38E9D4590919594A"
+				item: {
+					count: 1
+					id: "powah:crystal_nitro"
+				}
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1118D69DFD4DE423"]
+			icon: {
+				id: "pipez:universal_pipe"
+			}
+			id: "77FE35FFB67FD746"
+			rewards: [{
+				id: "11ECA56E93C50E8E"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7053AEFFB79DA652"
+				item: {
+					count: 1
+					id: "pipez:universal_pipe"
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1118D69DFD4DE423"]
+			icon: {
+				id: "pipez:wrench"
+			}
+			id: "1AA1BC194652A5EA"
+			rewards: [{
+				id: "509D236FF0C4FF52"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "38562D27DBAA09BF"
+				item: {
+					count: 1
+					id: "pipez:wrench"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["1AA1BC194652A5EA"]
+			icon: {
+				id: "pipez:ultimate_upgrade"
+			}
+			id: "549BF54DD6F14BA9"
+			rewards: [{
+				id: "1A512DD4DEECFE27"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3F0ECB06A2312920"
+				item: {
+					count: 1
+					id: "pipez:basic_upgrade"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 5.0d
+		}
+	]
+}

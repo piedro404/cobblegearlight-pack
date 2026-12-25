@@ -1,0 +1,8 @@
+name = "ftb-quests-neoforge-2101.1.39"
+filename = "ftb-quests-neoforge-2101.1.39.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/piedro404/cobblegearlight-pack/main/files/mods/ftb-quests-neoforge-2101.1.39.jar"
+hash-format = "sha256"
+hash = "40f9bea7bb96e8129303b0dc1b9e47b38234f52018ff332f967be03df07a466e"

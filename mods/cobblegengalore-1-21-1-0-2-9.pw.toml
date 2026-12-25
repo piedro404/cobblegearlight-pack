@@ -1,0 +1,8 @@
+name = "cobblegengalore-1.21.1-0.2.9"
+filename = "cobblegengalore-1.21.1-0.2.9.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/piedro404/cobblegearlight-pack/main/files/mods/cobblegengalore-1.21.1-0.2.9.jar"
+hash-format = "sha256"
+hash = "06f2969117c1b79c3114f3cc695f736e78ccab54dc5f8ce81cd585283da42ba2"

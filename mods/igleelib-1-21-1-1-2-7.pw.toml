@@ -1,0 +1,8 @@
+name = "igleelib-1.21.1-1.2.7"
+filename = "igleelib-1.21.1-1.2.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/6n6toXVb/versions/5mObcFWo/igleelib-1.21.1-1.2.7.jar"
+hash-format = "sha1"
+hash = "c7e3aaffa02357e1c0b194419ba3f44565aadac8"

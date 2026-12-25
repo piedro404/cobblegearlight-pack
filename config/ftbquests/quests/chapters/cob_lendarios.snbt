@@ -1,0 +1,2527 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "cob_lendarios"
+	group: "3771BC83752FFBBC"
+	icon: {
+		id: "cobblemon:master_ball"
+	}
+	id: "1C78C21E0DEA05E0"
+	order_index: 3
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "cobblemon:master_ball"
+			}
+			id: "50877ABDF49EE2FF"
+			rewards: [{
+				id: "705C2609B805AF6C"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "374CF737164E1634"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:articuno"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "5A766138D3C07A3F"
+			rewards: [{
+				id: "3ACCDF0BA2EEEF4A"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "58C248694596B531"
+				type: "custom"
+			}]
+			x: -9.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:zapdos"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "7940B078336A2915"
+			rewards: [{
+				id: "3B151D487051674C"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "75A73BA559E1D6E4"
+				type: "custom"
+			}]
+			x: -7.75d
+			y: 2.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:moltres"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "1C7637F807F7FBF9"
+			rewards: [{
+				id: "77753240F01E4625"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "5D92CEF04AD5815B"
+				type: "custom"
+			}]
+			x: -6.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:mewtwo"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "7BAB52304BB54ACE"
+			rewards: [{
+				id: "15E65BE9D41655CA"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "118EAAA2EF4992FE"
+				type: "custom"
+			}]
+			x: -5.25d
+			y: 2.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:mew"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "5BD5BF45E3411F80"
+			rewards: [{
+				id: "1833D00FF21DA16B"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3CD9E63775ACBD36"
+				type: "custom"
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:raikou"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "791DD93778727862"
+			rewards: [{
+				id: "5B422E34F4BFB965"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "5CF853F03BA3BB26"
+				type: "custom"
+			}]
+			x: -9.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:entei"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "1F07B80D71D66D0F"
+			rewards: [{
+				id: "52CFF49549BCEA37"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7721AE60DC1015E6"
+				type: "custom"
+			}]
+			x: -7.75d
+			y: 3.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:suicune"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "1491D4557E3AD0EF"
+			rewards: [{
+				id: "5D8CB40895F00240"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "5803A7DC2BDC2B77"
+				type: "custom"
+			}]
+			x: -6.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:lugia"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "32B6AFC7279AF081"
+			rewards: [{
+				id: "1A200CC792B5A006"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "711FA54D9354B374"
+				type: "custom"
+			}]
+			x: -5.25d
+			y: 3.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:hooh"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "54BB71E0CF25C222"
+			rewards: [{
+				id: "7D0ADCB846B37B74"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "55C5BA0EA417809C"
+				type: "custom"
+			}]
+			x: -4.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:celebi"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "57799E09CF9CA43A"
+			rewards: [{
+				id: "5041FB95AE620FB0"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3F4CD4A82B2A1BF0"
+				type: "custom"
+			}]
+			x: -2.75d
+			y: 3.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:regirock"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "3CAF7104EA52C834"
+			rewards: [{
+				id: "19A228195B89ED09"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "74A92395BE14DED7"
+				type: "custom"
+			}]
+			x: -9.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:regice"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "15D034A775150702"
+			rewards: [{
+				id: "3A05A122EE04C4E6"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "767BDFBC55BDD970"
+				type: "custom"
+			}]
+			x: -7.75d
+			y: 5.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:registeel"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "54DD1A1D03E34130"
+			rewards: [{
+				id: "50A831FAC355AFBE"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "35D63C635F75F61F"
+				type: "custom"
+			}]
+			x: -6.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:latias"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "1F2469C35112C1CC"
+			rewards: [{
+				id: "5E40952F6FAAFE55"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1FC1FDA6C0C698E4"
+				type: "custom"
+			}]
+			x: -5.25d
+			y: 5.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:latios"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "1692E16A2D8431BB"
+			rewards: [{
+				id: "31B3C54D3F9BCFF9"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "73EDB873B717C393"
+				type: "custom"
+			}]
+			x: -4.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:kyogre"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "1680559CEF61CDE8"
+			rewards: [{
+				id: "1335621C0909AD8B"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7666CCCBA3FBD447"
+				type: "custom"
+			}]
+			x: -2.75d
+			y: 5.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:groudon"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "5D0F63F1C78F4C07"
+			rewards: [{
+				id: "70F1EE5D0386323E"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7474C5D682992FB2"
+				type: "custom"
+			}]
+			x: -1.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:rayquaza"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "599CE61177A72533"
+			rewards: [{
+				id: "3C3A7560256C368E"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "513E050013D13DCB"
+				type: "custom"
+			}]
+			x: -0.25d
+			y: 5.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:jirachi"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "334CFEFA9F4D12BE"
+			rewards: [{
+				id: "352A16AE169F73D8"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1402DB9622D61D6E"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:deoxys"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "175451D0C23EAFBC"
+			rewards: [{
+				id: "1B72EC39B4B89483"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "32646EB9D9421C27"
+				type: "custom"
+			}]
+			x: 2.25d
+			y: 5.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:uxie"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "1986AED106428A1E"
+			rewards: [{
+				id: "70D0402E320E4179"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "34553DD0468CEA6D"
+				type: "custom"
+			}]
+			x: -9.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:mesprit"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "514BE071F840A551"
+			rewards: [{
+				id: "31DEFB0F09D69A88"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "53CD121850842EFD"
+				type: "custom"
+			}]
+			x: -7.75d
+			y: 6.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:azelf"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "366C4590D5F7A1D4"
+			rewards: [{
+				id: "3132E537F134984D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3B731CD343457173"
+				type: "custom"
+			}]
+			x: -6.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:dialga"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "73315BCD1E8B279D"
+			rewards: [{
+				id: "304121EC5D79647E"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1FA4B93AC1748448"
+				type: "custom"
+			}]
+			x: -5.25d
+			y: 6.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:palkia"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "51CFF911B7125CA6"
+			rewards: [{
+				id: "73CAC21B827AB24F"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3BDE99B66D1A744F"
+				type: "custom"
+			}]
+			x: -4.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:heatran"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "758FFCE0C6ED1D75"
+			rewards: [{
+				id: "19F950C87FAD641F"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3E816A1F2C904B14"
+				type: "custom"
+			}]
+			x: -2.75d
+			y: 6.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:regigigas"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "7EF1173318756E1E"
+			rewards: [{
+				id: "7CA3AD4D287792EA"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1A5C44A29149F73E"
+				type: "custom"
+			}]
+			x: -1.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:giratina"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "394278DAB9AAC87D"
+			rewards: [{
+				id: "5DA2EF010C687B5D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "5C2AF3B36BC7A5F2"
+				type: "custom"
+			}]
+			x: -0.25d
+			y: 6.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:cresselia"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "12AF6760A133E177"
+			rewards: [{
+				id: "1D20C57305F03C9B"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "19C48C93DDBF3FE9"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:phione"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "70FEAFC2048ECC8B"
+			rewards: [{
+				id: "3C776C2BB7202128"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "751D7DB436CA1832"
+				type: "custom"
+			}]
+			x: 2.25d
+			y: 6.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:manaphy"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "3BF449F4704D8ED5"
+			rewards: [{
+				id: "73EB342F5975BBAB"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7D2515C3E89548B4"
+				type: "custom"
+			}]
+			x: 3.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:darkrai"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "100E169AEAF437E1"
+			rewards: [{
+				id: "7A4ADF3D266FBFF4"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7EB2447E38B95B11"
+				type: "custom"
+			}]
+			x: 4.75d
+			y: 6.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:shaymin"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "5A131010C395D359"
+			rewards: [{
+				id: "3CE1560C6A51D847"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "19CA5835820F355B"
+				type: "custom"
+			}]
+			x: 6.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:arceus"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "1F1EB1FE9C5ABE1F"
+			rewards: [{
+				id: "1056A46FE9B4E65A"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7E57BA05AC7D7616"
+				type: "custom"
+			}]
+			x: 7.25d
+			y: 6.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:victini"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "1C2A661D7D1C7FD2"
+			rewards: [{
+				id: "1D8AE2DC8008A9B5"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "5A26273C75A58163"
+				type: "custom"
+			}]
+			x: -9.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:cobalion"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "3EC0FA40F91058FE"
+			rewards: [{
+				id: "30BC05FD9F1FD057"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "79FB571F8DAAB1AA"
+				type: "custom"
+			}]
+			x: -7.75d
+			y: 8.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:terrakion"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "31C2640B62961508"
+			rewards: [{
+				id: "53E9637B2F44352F"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1168D98B8057AA7F"
+				type: "custom"
+			}]
+			x: -6.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:virizion"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "7A24C431EF24F625"
+			rewards: [{
+				id: "705A2A5FC8C1D854"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7224B4CB7177D573"
+				type: "custom"
+			}]
+			x: -5.25d
+			y: 8.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:tornadus"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "3F0606B57A161C33"
+			rewards: [{
+				id: "594EF2ECDCE19EDD"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "530E505816B07E21"
+				type: "custom"
+			}]
+			x: -4.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:thundurus"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "37726605A572F184"
+			rewards: [{
+				id: "5EBEF0E841447EAE"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "13C112492945D1F1"
+				type: "custom"
+			}]
+			x: -2.75d
+			y: 8.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:reshiram"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "7B9B8D8BCC686C82"
+			rewards: [{
+				id: "55FEC9CF34DD6C9B"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3D4C2E8D0980DB3E"
+				type: "custom"
+			}]
+			x: -1.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:zekrom"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "5270191C17F05FA4"
+			rewards: [{
+				id: "3E0A1C14A6AE85FB"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "5F11DBD4AD99B625"
+				type: "custom"
+			}]
+			x: -0.25d
+			y: 8.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:landorus"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "37F72219624B9C4F"
+			rewards: [{
+				id: "77DAB1FF6585B074"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "33FBAC0BC34952B0"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:kyurem"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "38B36D0E9AD2AFDA"
+			rewards: [{
+				id: "56DE41F4464B7850"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "77182952EAA68C9C"
+				type: "custom"
+			}]
+			x: 2.25d
+			y: 8.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:keldeo"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "5F6B6AA94D2C2CE3"
+			rewards: [{
+				id: "743AABDEB26FF100"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3F8377CE51BF72CB"
+				type: "custom"
+			}]
+			x: 3.5d
+			y: 8.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:meloetta"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "3A04A71A1B3CE649"
+			rewards: [{
+				id: "771ECDC65ADB9AAD"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7A0478C1B1ED1CDF"
+				type: "custom"
+			}]
+			x: 4.75d
+			y: 8.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:genesect"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "308A961BB827DE7D"
+			rewards: [{
+				id: "5193EC2110EC42F2"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "5349B71CD32E4798"
+				type: "custom"
+			}]
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:xerneas"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "1A97E9A8CD802F84"
+			rewards: [{
+				id: "5DDDC26E6A0BB7C5"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1E8580BCCD24A256"
+				type: "custom"
+			}]
+			x: -9.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:yveltal"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "129BE734ADA314E2"
+			rewards: [{
+				id: "11EF296DF9623128"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "14193EB9A0FA12D7"
+				type: "custom"
+			}]
+			x: -7.75d
+			y: 9.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:zygarde"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "136D92A75C5FDAE2"
+			rewards: [{
+				id: "19CBE497A011054C"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1C830E65CE9A959D"
+				type: "custom"
+			}]
+			x: -6.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:diancie"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "37CF8E6D299A6835"
+			rewards: [{
+				id: "1F3ABC4B480FF734"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "33E2C377A989BA74"
+				type: "custom"
+			}]
+			x: -5.25d
+			y: 9.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:hoopa"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "553A5DBC5073A453"
+			rewards: [{
+				id: "5E1AA12A6E4AC645"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "5AEDE4A43AD49981"
+				type: "custom"
+			}]
+			x: -4.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:volcanion"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "52AE46DA0D687006"
+			rewards: [{
+				id: "1F2B93728A47E3BA"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "32797DF9591320DD"
+				type: "custom"
+			}]
+			x: -2.75d
+			y: 9.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:typenull"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "799324A33F7237FD"
+			rewards: [{
+				id: "7F14D6642028814E"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "39AB3BD359487948"
+				type: "custom"
+			}]
+			x: -9.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:silvally"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "1C2CC3311A3C8CAF"
+			rewards: [{
+				id: "73315DAC7419F4D5"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "5E49342754F812F3"
+				type: "custom"
+			}]
+			x: -7.75d
+			y: 11.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:tapukoko"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "1380EE15F5A60FEC"
+			rewards: [{
+				id: "537DB25823391C2E"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "5AAF754B2DC1C9F7"
+				type: "custom"
+			}]
+			x: -6.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:tapulele"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "1BDB2862C3DAA8B5"
+			rewards: [{
+				id: "361AA6B924974EC0"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "5051959E75953090"
+				type: "custom"
+			}]
+			x: -5.25d
+			y: 11.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:tapubulu"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "58E638E087A49651"
+			rewards: [{
+				id: "7B043330333B3C80"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "718BECD5711ABA3E"
+				type: "custom"
+			}]
+			x: -4.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:tapufini"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "555F84211E552396"
+			rewards: [{
+				id: "7853A9F75D3A87B8"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1CBEDE6B7EC14AD2"
+				type: "custom"
+			}]
+			x: -2.75d
+			y: 11.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:cosmog"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "7D426813E45F62B5"
+			rewards: [{
+				id: "59454CBDFAE82261"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7ABB97D81E785296"
+				type: "custom"
+			}]
+			x: -1.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:solgaleo"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "58AC67D05EAE3789"
+			rewards: [{
+				id: "1892B310F1F39221"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "77B37B83C34E895F"
+				type: "custom"
+			}]
+			x: -0.25d
+			y: 11.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:lunala"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "5619B4FBADCF68F5"
+			rewards: [{
+				id: "148C156DB4456F24"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1610E52368D60A44"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:necrozma"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "59D63E8617B9D9FF"
+			rewards: [{
+				id: "32BB6E75CF11975D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3390F4E4B19A8E49"
+				type: "custom"
+			}]
+			x: 2.25d
+			y: 11.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:magearna"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "3769AB6AA813D5F9"
+			rewards: [{
+				id: "738D159C99153C6B"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7D2F906E04475CAA"
+				type: "custom"
+			}]
+			x: 3.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:marshadow"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "5BBA470E1B12FBC3"
+			rewards: [{
+				id: "361DAAFB7D48BB11"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "75548B638A065623"
+				type: "custom"
+			}]
+			x: 4.75d
+			y: 11.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:zeraora"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "5D6B719A45610218"
+			rewards: [{
+				id: "5720534E65112B92"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "75614958973A25AC"
+				type: "custom"
+			}]
+			x: 6.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:meltan"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "56D98BD593F7B707"
+			rewards: [{
+				id: "129E0C906BD132F6"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7EB84CD905149962"
+				type: "custom"
+			}]
+			x: 7.25d
+			y: 11.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:melmetal"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "72A6E39DAAFD8B28"
+			rewards: [{
+				id: "3848780533E8083B"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "70202FBF34818975"
+				type: "custom"
+			}]
+			x: 8.5d
+			y: 11.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:zacian"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "7A04187E87E3DDD7"
+			rewards: [{
+				id: "5278A631037F696E"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "509A283BAB3FC21D"
+				type: "custom"
+			}]
+			x: -9.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:zamazenta"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "5B90AB8AC05348C0"
+			rewards: [{
+				id: "1396428F3897EED1"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1ED873A7EC15FEC6"
+				type: "custom"
+			}]
+			x: -7.75d
+			y: 12.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:eternatus"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "52C9BAAA5D772357"
+			rewards: [{
+				id: "31A4C64EEDE9896A"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3FDFD7E7FF1FDB2A"
+				type: "custom"
+			}]
+			x: -6.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:kubfu"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "799726027D857E79"
+			rewards: [{
+				id: "16116153596CAB6E"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "5D5F886FB40A8829"
+				type: "custom"
+			}]
+			x: -5.25d
+			y: 12.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:urshifu"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "3FD608A826F40BF2"
+			rewards: [{
+				id: "5023A470F6C38A18"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "38BDF642157D8D56"
+				type: "custom"
+			}]
+			x: -4.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:regieleki"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "30DE29F018FDC354"
+			rewards: [{
+				id: "1A880D8EB1C8B066"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3257B059D2DC8FB2"
+				type: "custom"
+			}]
+			x: -2.75d
+			y: 12.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:regidrago"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "7AC278B95212AA43"
+			rewards: [{
+				id: "11F71F745575BAE6"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "110B058410411FAB"
+				type: "custom"
+			}]
+			x: -1.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:glastrier"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "1C7F80802EEB7574"
+			rewards: [{
+				id: "33C764147D565E34"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "78BF81DC766F02C6"
+				type: "custom"
+			}]
+			x: -0.25d
+			y: 12.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:spectrier"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "39A7A30251C2BFFD"
+			rewards: [{
+				id: "50C26032D578475C"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "33CC509C45CE5971"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:calyrex"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "386DD19C02B5D805"
+			rewards: [{
+				id: "524095C2DF9DB2D9"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "5D4CB1B4521B1391"
+				type: "custom"
+			}]
+			x: 2.25d
+			y: 12.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:zarude"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "7FB180711D13E3CA"
+			rewards: [{
+				id: "10FE81373134280A"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "5C78E822A1EFF58F"
+				type: "custom"
+			}]
+			x: 3.5d
+			y: 12.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:enamorus"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "36E11F77B8E04AFD"
+			rewards: [{
+				id: "30C548C2C7ECD7FB"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1A079CF4CB350D68"
+				type: "custom"
+			}]
+			x: 4.75d
+			y: 12.5d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:tinglu"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "3C575768FEB50048"
+			rewards: [{
+				id: "744FCB3A89A38447"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "358BA028CFAAFC2B"
+				type: "custom"
+			}]
+			x: -9.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:chienpao"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "15549C4EF5125850"
+			rewards: [{
+				id: "33A3EC71B1A88A56"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1D72A83A978269B1"
+				type: "custom"
+			}]
+			x: -7.75d
+			y: 14.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:wochien"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "3F1403873029AB46"
+			rewards: [{
+				id: "3FCCC1D4D37079ED"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1DB446604289EBC0"
+				type: "custom"
+			}]
+			x: -6.5d
+			y: 14.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:chiyu"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "31BF63A9DBB1E9F2"
+			rewards: [{
+				id: "5DD019B411C7F313"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "199626680E22F02C"
+				type: "custom"
+			}]
+			x: -5.25d
+			y: 14.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:koraidon"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "313F45ADD581CE48"
+			rewards: [{
+				id: "1932BCA02198D449"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "377A48EAD9E9216E"
+				type: "custom"
+			}]
+			x: -4.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:miraidon"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "332E53A30494D14F"
+			rewards: [{
+				id: "3D544556FBE92D3F"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7E5EA148C53820BB"
+				type: "custom"
+			}]
+			x: -2.75d
+			y: 14.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:walkingwake"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "5E158784C869E938"
+			rewards: [{
+				id: "31ED82F6225BC764"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3E79EF1131B783C3"
+				type: "custom"
+			}]
+			x: -1.5d
+			y: 14.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:ironleaves"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "72EF6875AAE1C187"
+			rewards: [{
+				id: "18EE19D268DE1973"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3C829E8E135462C9"
+				type: "custom"
+			}]
+			x: -0.25d
+			y: 14.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:okidogi"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "3D24FE5AA30A71AD"
+			rewards: [{
+				id: "335A816FCC6AAE32"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "541C20C45A36FEEF"
+				type: "custom"
+			}]
+			x: 1.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:munkidori"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "1AEF5649F7F4AE18"
+			rewards: [{
+				id: "3BD720A0F2E6AD6D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1628F10A80071A61"
+				type: "custom"
+			}]
+			x: 2.25d
+			y: 14.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:fezandipiti"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "33DA55B3372685E1"
+			rewards: [{
+				id: "5D0E96DD68C28A17"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7BB1FDB88BDD596A"
+				type: "custom"
+			}]
+			x: 3.5d
+			y: 14.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:ogerpon"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "55C2C4CC17832FF0"
+			rewards: [{
+				id: "54DB147724E6B8D7"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "790871A6DB234B53"
+				type: "custom"
+			}]
+			x: 4.75d
+			y: 14.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:terapagos"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "79E2988D2F878A48"
+			rewards: [{
+				id: "55746B5D9BBC616F"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1EB00DE26CDC60D1"
+				type: "custom"
+			}]
+			x: 6.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:pecharunt"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "744537E4DAC6227D"
+			rewards: [{
+				id: "310490BE109D3739"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "50DAB21A86DCD060"
+				type: "custom"
+			}]
+			x: 7.25d
+			y: 14.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:gougingfire"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "3230399075B517B2"
+			rewards: [{
+				id: "194288E81269F7D6"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "399FDCB6211A6F49"
+				type: "custom"
+			}]
+			x: 8.5d
+			y: 14.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:ragingbolt"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "3AE154D114A9EFF1"
+			rewards: [{
+				id: "139B8E060C37374C"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "38E459E5BDC5F76E"
+				type: "custom"
+			}]
+			x: 9.75d
+			y: 14.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:ironboulder"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "7F074804F8851591"
+			rewards: [{
+				id: "503984D00CF51FE0"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "19BC407BEC43790A"
+				type: "custom"
+			}]
+			x: 11.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["50877ABDF49EE2FF"]
+			icon: {
+				components: {
+					"cobblemon:pokemon_item": {
+						aspects: [ ]
+						species: "cobblemon:ironcrown"
+					}
+				}
+				id: "cobblemon:pokemon_model"
+			}
+			id: "155A1FDBF66848EA"
+			rewards: [{
+				id: "7864E36C98E80EE4"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "37B32B63FDE9DCCE"
+				type: "custom"
+			}]
+			x: 12.25d
+			y: 14.0d
+		}
+		{
+			dependencies: ["5A766138D3C07A3F", "7940B078336A2915", "1C7637F807F7FBF9", "7BAB52304BB54ACE", "5BD5BF45E3411F80", "791DD93778727862", "1F07B80D71D66D0F", "1491D4557E3AD0EF", "32B6AFC7279AF081", "54BB71E0CF25C222", "57799E09CF9CA43A", "3CAF7104EA52C834", "15D034A775150702", "54DD1A1D03E34130", "1F2469C35112C1CC", "1692E16A2D8431BB", "1680559CEF61CDE8", "5D0F63F1C78F4C07", "599CE61177A72533", "334CFEFA9F4D12BE", "175451D0C23EAFBC", "1986AED106428A1E", "514BE071F840A551", "366C4590D5F7A1D4", "73315BCD1E8B279D", "51CFF911B7125CA6", "758FFCE0C6ED1D75", "7EF1173318756E1E", "394278DAB9AAC87D", "12AF6760A133E177", "70FEAFC2048ECC8B", "3BF449F4704D8ED5", "100E169AEAF437E1", "5A131010C395D359", "1F1EB1FE9C5ABE1F", "1C2A661D7D1C7FD2", "3EC0FA40F91058FE", "31C2640B62961508", "7A24C431EF24F625", "3F0606B57A161C33", "37726605A572F184", "7B9B8D8BCC686C82", "5270191C17F05FA4", "37F72219624B9C4F", "38B36D0E9AD2AFDA", "5F6B6AA94D2C2CE3", "3A04A71A1B3CE649", "308A961BB827DE7D", "1A97E9A8CD802F84", "129BE734ADA314E2", "136D92A75C5FDAE2", "37CF8E6D299A6835", "553A5DBC5073A453", "52AE46DA0D687006", "799324A33F7237FD", "1C2CC3311A3C8CAF", "1380EE15F5A60FEC", "1BDB2862C3DAA8B5", "58E638E087A49651", "555F84211E552396", "7D426813E45F62B5", "58AC67D05EAE3789", "5619B4FBADCF68F5", "59D63E8617B9D9FF", "3769AB6AA813D5F9", "5BBA470E1B12FBC3", "5D6B719A45610218", "56D98BD593F7B707", "72A6E39DAAFD8B28", "7A04187E87E3DDD7", "5B90AB8AC05348C0", "52C9BAAA5D772357", "799726027D857E79", "3FD608A826F40BF2", "30DE29F018FDC354", "7AC278B95212AA43", "1C7F80802EEB7574", "39A7A30251C2BFFD", "386DD19C02B5D805", "7FB180711D13E3CA", "36E11F77B8E04AFD", "3C575768FEB50048", "15549C4EF5125850", "3F1403873029AB46", "31BF63A9DBB1E9F2", "313F45ADD581CE48", "332E53A30494D14F", "5E158784C869E938", "72EF6875AAE1C187", "3D24FE5AA30A71AD", "1AEF5649F7F4AE18", "33DA55B3372685E1", "55C2C4CC17832FF0", "79E2988D2F878A48", "744537E4DAC6227D", "3230399075B517B2", "3AE154D114A9EFF1", "7F074804F8851591", "155A1FDBF66848EA"]
+			icon: {
+				id: "cobblemon:master_ball"
+			}
+			id: "754156291DFB92D9"
+			rewards: [{
+				id: "18DB71184C617488"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "344CB3C8D0FEBE72"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 16.0d
+		}
+	]
+}

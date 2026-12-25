@@ -1,0 +1,170 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "const_ferramentas"
+	group: "54ECFB02E018FC0F"
+	icon: {
+		id: "minecraft:iron_axe"
+	}
+	id: "59FE9555C2BA9141"
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "constructionstick:iron_stick"
+			}
+			id: "582CB2D0613131B6"
+			rewards: [{
+				id: "7805CC0C481B65CB"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "1ED1C323B12F4598"
+				item: {
+					count: 1
+					id: "constructionstick:iron_stick"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["582CB2D0613131B6"]
+			icon: {
+				id: "constructionstick:template_replacement"
+			}
+			id: "5E850CE3C39D932A"
+			rewards: [{
+				id: "19C4EAB4B494DF0D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1C09CBF35A6FA1F6"
+				item: {
+					count: 1
+					id: "constructionstick:template_replacement"
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["5E850CE3C39D932A"]
+			icon: {
+				id: "constructionstick:netherite_stick"
+			}
+			id: "5107582CDF6BB99A"
+			rewards: [{
+				id: "33BAF6ACD99D8684"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7BCF5B871328C68E"
+				item: {
+					count: 1
+					id: "constructionstick:netherite_stick"
+				}
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["582CB2D0613131B6"]
+			icon: {
+				id: "minecraft:glass"
+			}
+			id: "1486A471D78EC140"
+			rewards: [{
+				id: "34F31F7ACC4C248B"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3230006DC227EE2F"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			icon: {
+				id: "buildinggadgets2:gadget_building"
+			}
+			id: "373355183AAD501B"
+			rewards: [{
+				id: "1BAA54894AF3A92C"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "17A28896FD2A3985"
+				item: {
+					count: 1
+					id: "buildinggadgets2:gadget_building"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["373355183AAD501B"]
+			icon: {
+				id: "buildinggadgets2:gadget_exchanging"
+			}
+			id: "7962390ABE2D3F41"
+			rewards: [{
+				id: "57F18B60D9A222FD"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "5551AE1EEC215C05"
+				item: {
+					count: 1
+					id: "buildinggadgets2:gadget_exchanging"
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["7962390ABE2D3F41"]
+			icon: {
+				id: "buildinggadgets2:gadget_copy_paste"
+			}
+			id: "747A0935373366FC"
+			rewards: [{
+				id: "746A2FFF80C0706E"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "568C7B8EA42A2EDA"
+				item: {
+					count: 1
+					id: "buildinggadgets2:gadget_copy_paste"
+				}
+				type: "item"
+			}]
+			x: 4.0d
+			y: 3.0d
+		}
+	]
+}

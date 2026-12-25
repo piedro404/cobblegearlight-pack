@@ -1,0 +1,8 @@
+name = "trashcans-1.1.2-neoforge-mc1.21"
+filename = "trashcans-1.1.2-neoforge-mc1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/4QrnfueM/versions/TbzPls06/trashcans-1.1.2-neoforge-mc1.21.jar"
+hash-format = "sha1"
+hash = "f165900a2a9de539da47ea0609a5c303e4625679"

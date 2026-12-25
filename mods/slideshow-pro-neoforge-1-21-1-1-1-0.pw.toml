@@ -1,0 +1,8 @@
+name = "slideshow_pro-neoforge-1.21.1-1.1.0"
+filename = "slideshow_pro-neoforge-1.21.1-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/P6nYxysS/versions/zYYvj6gP/slideshow_pro-neoforge-1.21.1-1.1.0.jar"
+hash-format = "sha1"
+hash = "03f2d2477d65e4fb73427b7a164cf2497ba3412f"

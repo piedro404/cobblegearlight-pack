@@ -1,0 +1,8 @@
+name = "cobblemon_battle_tower-neoforge-1.11.24"
+filename = "cobblemon_battle_tower-neoforge-1.11.24.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/v19DG9nW/versions/ZOUIqmra/cobblemon_battle_tower-neoforge-1.11.24.jar"
+hash-format = "sha1"
+hash = "49854b7d272f6540a042b2904bf0cbe2f02b288c"

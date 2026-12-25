@@ -1,0 +1,8 @@
+name = "effortlessbuilding-4.2+1.21.1"
+filename = "effortlessbuilding-4.2+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/piedro404/cobblegearlight-pack/main/files/mods/effortlessbuilding-4.2%2B1.21.1.jar"
+hash-format = "sha256"
+hash = "6d4f4673a00b7f61688ab83d852d7853db9811ce6f926a02b34f8276d76e763c"

@@ -1,0 +1,101 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "util_fazendas"
+	group: "79938D146663B5A8"
+	icon: {
+		id: "minecraft:spawner"
+	}
+	id: "76816A008A01CE73"
+	order_index: 2
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:redstone_torch"
+			}
+			id: "71B1BA7163C083AD"
+			rewards: [{
+				id: "72649B8334EDD90D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3C0749C732F5AB27"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			icon: {
+				id: "modularrouters:modular_router"
+			}
+			id: "5E12D05249FAEA5E"
+			rewards: [{
+				id: "7193BE5C5EC72853"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "380BB5A0160AA31A"
+				item: {
+					count: 1
+					id: "modularrouters:modular_router"
+				}
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5E12D05249FAEA5E"]
+			icon: {
+				id: "modularrouters:breaker_module"
+			}
+			id: "5ADDE2F354BDA72D"
+			rewards: [{
+				id: "374A7B6A76C2C11D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "74D22A16B3B4295B"
+				item: {
+					count: 1
+					id: "modularrouters:breaker_module"
+				}
+				type: "item"
+			}]
+			x: -2.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["5ADDE2F354BDA72D"]
+			icon: {
+				id: "modularrouters:sender_module_2"
+			}
+			id: "1490E5E128530BBA"
+			rewards: [{
+				id: "5B60E7FD2B417FE0"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7CF4F0FC0DAC4B23"
+				item: {
+					count: 1
+					id: "modularrouters:sender_module_2"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+	]
+}

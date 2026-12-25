@@ -1,0 +1,8 @@
+name = "TMTCF-NF-1.21.1-2.0.4"
+filename = "TMTCF-NF-1.21.1-2.0.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/LSnXhPa7/versions/F9ho6FHG/TMTCF-NF-1.21.1-2.0.4.jar"
+hash-format = "sha1"
+hash = "5e0a33b5af457a23e0332169f7fd46aa538a4549"

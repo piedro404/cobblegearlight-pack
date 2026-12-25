@@ -1,0 +1,128 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "rec_fazendas"
+	group: "5B66FA2766535A9E"
+	icon: {
+		id: "botanypots:terracotta_botany_pot"
+	}
+	id: "542791F198A13BDA"
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "botanypots:terracotta_botany_pot"
+			}
+			id: "5B6197C27D98BD70"
+			rewards: [{
+				id: "5A32EDD4AD34BBF9"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "5737DF339A81B51B"
+				count: 4
+				item: {
+					count: 1
+					id: "botanypots:terracotta_botany_pot"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B6197C27D98BD70"]
+			icon: {
+				id: "mysticalagriculture:inferium_essence"
+			}
+			id: "53278A76DE1736C6"
+			rewards: [{
+				id: "1AE269D46147F525"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "357567273C12A64F"
+				count: 32
+				item: {
+					count: 1
+					id: "mysticalagriculture:inferium_essence"
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["53278A76DE1736C6"]
+			icon: {
+				id: "mysticalagriculture:prudentium_essence"
+			}
+			id: "729253060B7EC7F5"
+			rewards: [{
+				id: "10778EA69707105F"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1343C0E43C10E037"
+				count: 16
+				item: {
+					count: 1
+					id: "mysticalagriculture:prudentium_essence"
+				}
+				type: "item"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["729253060B7EC7F5"]
+			icon: {
+				id: "mysticalagriculture:supremium_block"
+			}
+			id: "343A1BAAB19CFB06"
+			rewards: [{
+				id: "7A259ED6E827DE09"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "1CE49EA1193885C1"
+				item: {
+					count: 1
+					id: "mysticalagriculture:supremium_block"
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5B6197C27D98BD70"]
+			icon: {
+				id: "minecraft:cobblestone"
+			}
+			id: "7CAA378E00FB97CF"
+			rewards: [{
+				id: "72EC94D84449CFB9"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3436A5F3DD159E1D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+	]
+}

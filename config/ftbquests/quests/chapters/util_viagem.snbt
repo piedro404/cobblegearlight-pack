@@ -1,0 +1,123 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "rsquare"
+	filename: "util_viagem"
+	group: "79938D146663B5A8"
+	icon: {
+		id: "pokebike:red_bike"
+	}
+	id: "7BC701DDDF117047"
+	order_index: 1
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "pokebike:red_bike"
+			}
+			id: "79D990C57ABBFE01"
+			rewards: [{
+				id: "317769E1B71CFA88"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "1467E68E2041EB20"
+				item: {
+					count: 1
+					id: "pokebike:red_bike"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["79D990C57ABBFE01"]
+			icon: {
+				id: "create:track"
+			}
+			id: "5F4AF7314F17D20E"
+			rewards: [{
+				id: "1AB6F865664C1ECD"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "504BD2B242C8A8AB"
+				count: 16
+				item: {
+					count: 1
+					id: "create:track"
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			icon: {
+				id: "exposure:camera"
+			}
+			id: "3D50D2A347D7DBA8"
+			rewards: [{
+				id: "5F29579A2C5983CF"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1CCF465FFF381C07"
+				item: {
+					count: 1
+					id: "exposure:camera"
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: 3.0d
+		}
+		{
+			icon: {
+				id: "slide_show:projector"
+			}
+			id: "3A73B176B83A278F"
+			rewards: [{
+				id: "1DC0E35EF604673D"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "5AB460C7F75A36F2"
+				item: {
+					count: 1
+					id: "slide_show:projector"
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			icon: {
+				id: "minecraft:emerald"
+			}
+			id: "1FE197B648AB79FB"
+			rewards: [{
+				id: "5AB329CCCF5AEDC7"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "35397B0C39E50D1D"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+	]
+}

@@ -1,0 +1,8 @@
+name = "PastureLoot-neoforge-2.0.0+1.21.1"
+filename = "PastureLoot-neoforge-2.0.0+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XP2jcAo0/versions/Cyviw40o/PastureLoot-neoforge-2.0.0%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "13e345f4a2ea7c2fd22dc347f91eff24174b04c6"

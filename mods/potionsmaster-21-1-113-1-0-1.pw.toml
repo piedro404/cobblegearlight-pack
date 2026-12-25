@@ -1,0 +1,8 @@
+name = "potionsmaster-21.1.113-1.0.1"
+filename = "potionsmaster-21.1.113-1.0.1.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/piedro404/cobblegearlight-pack/main/files/mods/potionsmaster-21.1.113-1.0.1.jar"
+hash-format = "sha256"
+hash = "df18c93b8ab22ac529f5dd8342678f3a3c287d85ff9a587ed31b27b79ed42560"

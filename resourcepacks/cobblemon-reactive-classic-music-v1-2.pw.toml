@@ -1,0 +1,8 @@
+name = "Cobblemon-Reactive-Classic-Music-v1.2"
+filename = "Cobblemon-Reactive-Classic-Music-v1.2.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/TLgPsS8t/versions/DY2X8vjA/Cobblemon-Reactive-Classic-Music-v1.2.zip"
+hash-format = "sha1"
+hash = "5cb03f3d1acea0772d95b4737a4e31c497791832"

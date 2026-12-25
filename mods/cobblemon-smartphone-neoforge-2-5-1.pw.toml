@@ -1,0 +1,8 @@
+name = "cobblemon_smartphone-neoforge-2.5.1"
+filename = "cobblemon_smartphone-neoforge-2.5.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/n2f1HbK8/versions/Hb9yHmLD/cobblemon_smartphone-neoforge-2.5.1.jar"
+hash-format = "sha1"
+hash = "121df9e55054d8c75fe7e92db041ab2e935750fe"

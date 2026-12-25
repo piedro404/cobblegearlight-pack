@@ -1,0 +1,121 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "cob_criacao"
+	group: "3771BC83752FFBBC"
+	icon: {
+		id: "cobblemon:pasture"
+	}
+	id: "5A43B91CC1F8048D"
+	order_index: 1
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "cobblemon:pasture"
+			}
+			id: "7E45C6C437D7807D"
+			rewards: [{
+				id: "551AD76BC2B752F6"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "31EC773CE1165CC3"
+				item: {
+					count: 1
+					id: "cobblemon:pasture"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7E45C6C437D7807D"]
+			icon: {
+				id: "minecraft:egg"
+			}
+			id: "13719191D7CF6BB8"
+			rewards: [{
+				id: "1019FE8B35D43E3C"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "387EA80F1C197266"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7E45C6C437D7807D"]
+			icon: {
+				id: "cobblemon:everstone"
+			}
+			id: "792157933F24911F"
+			rewards: [{
+				id: "3D92879F2500BD47"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "53D8CAAAB602A538"
+				item: {
+					count: 1
+					id: "cobblemon:everstone"
+				}
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["792157933F24911F"]
+			icon: {
+				id: "cobblemon:destiny_knot"
+			}
+			id: "7210D93FC7784351"
+			rewards: [{
+				id: "5CCC1ED669BC43EC"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7DFA7F3E1CAEF4D1"
+				item: {
+					count: 1
+					id: "cobblemon:destiny_knot"
+				}
+				type: "item"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["13719191D7CF6BB8"]
+			icon: {
+				id: "minecraft:glowstone_dust"
+			}
+			id: "3FB259BECEAF9C9C"
+			rewards: [{
+				id: "164D07993E1DBDAD"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3309ACF8B0664705"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 0.0d
+		}
+	]
+}

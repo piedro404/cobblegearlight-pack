@@ -1,0 +1,8 @@
+name = "cobblemon-battle-extras-neoforge-1.13.47"
+filename = "cobblemon-battle-extras-neoforge-1.13.47.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/2iY8VFqL/versions/kXNdY5X7/cobblemon-battle-extras-neoforge-1.13.47.jar"
+hash-format = "sha1"
+hash = "a22494e92b0b05c4b432af247f5f1a3cbf399c95"

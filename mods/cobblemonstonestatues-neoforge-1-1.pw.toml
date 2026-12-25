@@ -1,0 +1,8 @@
+name = "cobblemonstonestatues-neoforge-1.1"
+filename = "cobblemonstonestatues-neoforge-1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MTdmpNqd/versions/fjmqrivb/cobblemonstonestatues-neoforge-1.1.jar"
+hash-format = "sha1"
+hash = "5236c2e318f99ab1b0b38897ac848aae7f55627b"

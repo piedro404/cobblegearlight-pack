@@ -1,0 +1,8 @@
+name = "PKGBadges-7.1"
+filename = "PKGBadges-7.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vEkz5T55/versions/8YlLoIrp/PKGBadges-7.1.jar"
+hash-format = "sha1"
+hash = "bab0694409ce7e67dc2e338ebb2e4af0832577e3"

@@ -1,0 +1,117 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "exploracao"
+	group: "32DF579D7ECA8182"
+	icon: {
+		id: "minecraft:compass"
+	}
+	id: "50C9504220DAB6F9"
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:filled_map"
+			}
+			id: "7801EC1ADA637FB0"
+			rewards: [{
+				id: "7F70D091D7085896"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "16618391A62958E8"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7801EC1ADA637FB0"]
+			icon: {
+				id: "naturescompass:naturescompass"
+			}
+			id: "3B99136B9CEFD580"
+			rewards: [{
+				id: "5538ED8FDB44F2AD"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "12B81C2D84C319B3"
+				item: {
+					count: 1
+					id: "naturescompass:naturescompass"
+				}
+				type: "item"
+			}]
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["7801EC1ADA637FB0"]
+			icon: {
+				id: "explorerscompass:explorerscompass"
+			}
+			id: "3F0DF60AA15370AE"
+			rewards: [{
+				id: "59EB2E4AA0D3D88F"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3B0908E7F47E7656"
+				item: {
+					count: 1
+					id: "explorerscompass:explorerscompass"
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["3F0DF60AA15370AE"]
+			icon: {
+				id: "minecraft:chest"
+			}
+			id: "1AC04ED22ADE5D39"
+			rewards: [{
+				id: "364B83A42F5EDC28"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1B74645C17F6B568"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1AC04ED22ADE5D39"]
+			icon: {
+				id: "minecraft:cooked_beef"
+			}
+			id: "7004D57BE0205649"
+			rewards: [{
+				id: "1C48B2FE5C3CB0CF"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "30DEB4150A5C6A71"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 1.5d
+		}
+	]
+}

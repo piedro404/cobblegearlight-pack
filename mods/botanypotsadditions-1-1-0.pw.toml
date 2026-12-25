@@ -1,0 +1,8 @@
+name = "botanypotsadditions-1.1.0"
+filename = "botanypotsadditions-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/piedro404/cobblegearlight-pack/main/files/mods/botanypotsadditions-1.1.0.jar"
+hash-format = "sha256"
+hash = "408f9f0e80b395ca09ec0a0d1fd9bf82953b0354f3b13e22a7b9708d3f6753f2"

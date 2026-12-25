@@ -1,0 +1,293 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "cob_ginasios"
+	group: "3771BC83752FFBBC"
+	icon: {
+		id: "minecraft:gold_block"
+	}
+	id: "3BE8836E521F2F10"
+	order_index: 2
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:gold_ingot"
+			}
+			id: "3378DAE6EE6A9AB4"
+			rewards: [{
+				id: "51C02BA2EE544C2D"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "1F2382E98C4F318B"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7AF76DFADFB94E61", "7F7BA8C360A944FE", "7ABEE8FB8850B24F", "1C293ECD16BEBD7B", "7E6008E1DCB3849C", "1DBACB9EB9FA4903", "323A92A492C8C2C9", "5391A58CC24DC2BF"]
+			icon: {
+				id: "minecraft:gold_nugget"
+			}
+			id: "73A8410C0270544D"
+			rewards: [{
+				id: "1AA587BB6901E223"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "33D9FE947C99B8C8"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3378DAE6EE6A9AB4"]
+			icon: {
+				id: "minecraft:crying_obsidian"
+			}
+			id: "78609694DE475203"
+			rewards: [{
+				id: "35A67DD1001F2914"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3EDDB31F1C3BB067"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["78609694DE475203"]
+			icon: {
+				id: "minecraft:amethyst_shard"
+			}
+			id: "18D39AE0CC5FACB0"
+			rewards: [{
+				id: "37F25DF849260476"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "59014E1CEF921869"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["73A8410C0270544D"]
+			icon: {
+				id: "minecraft:beacon"
+			}
+			id: "31062D4EF6249B6C"
+			rewards: [{
+				id: "35CB69434AC14B56"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "75329C339F952521"
+				type: "checkmark"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3378DAE6EE6A9AB4"]
+			icon: {
+				id: "pkgbadges:the_boulder_badge"
+			}
+			id: "7AF76DFADFB94E61"
+			rewards: [{
+				id: "560623BCF07E8061"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "30EFE10B41A089C3"
+				item: {
+					count: 1
+					id: "pkgbadges:the_boulder_badge"
+				}
+				type: "item"
+			}]
+			x: -3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3378DAE6EE6A9AB4"]
+			icon: {
+				id: "pkgbadges:the_cascade_badge"
+			}
+			id: "7F7BA8C360A944FE"
+			rewards: [{
+				id: "7CF13C1033C2C5DD"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "71CF2C279F1BDCBD"
+				item: {
+					count: 1
+					id: "pkgbadges:the_cascade_badge"
+				}
+				type: "item"
+			}]
+			x: -1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3378DAE6EE6A9AB4"]
+			icon: {
+				id: "pkgbadges:the_thunder_badge"
+			}
+			id: "7ABEE8FB8850B24F"
+			rewards: [{
+				id: "559DC08EE24BD5EB"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "31C1F24158212D23"
+				item: {
+					count: 1
+					id: "pkgbadges:the_thunder_badge"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3378DAE6EE6A9AB4"]
+			icon: {
+				id: "pkgbadges:the_rainbow_badge"
+			}
+			id: "1C293ECD16BEBD7B"
+			rewards: [{
+				id: "3C1584C082AB3D7B"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "55F0A6A9DE1F58F8"
+				item: {
+					count: 1
+					id: "pkgbadges:the_rainbow_badge"
+				}
+				type: "item"
+			}]
+			x: 1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3378DAE6EE6A9AB4"]
+			icon: {
+				id: "pkgbadges:the_soul_badge"
+			}
+			id: "7E6008E1DCB3849C"
+			rewards: [{
+				id: "3B54A6333C81DD1F"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "385150BDAB68AD20"
+				item: {
+					count: 1
+					id: "pkgbadges:the_soul_badge"
+				}
+				type: "item"
+			}]
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3378DAE6EE6A9AB4"]
+			icon: {
+				id: "pkgbadges:the_marsh_badge"
+			}
+			id: "1DBACB9EB9FA4903"
+			rewards: [{
+				id: "32E6909588D004D2"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "5E4D059D6200E865"
+				item: {
+					count: 1
+					id: "pkgbadges:the_marsh_badge"
+				}
+				type: "item"
+			}]
+			x: 4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3378DAE6EE6A9AB4"]
+			icon: {
+				id: "pkgbadges:the_volcano_badge"
+			}
+			id: "323A92A492C8C2C9"
+			rewards: [{
+				id: "5858E26CB498793C"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "743CB77FB8745F93"
+				item: {
+					count: 1
+					id: "pkgbadges:the_volcano_badge"
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["3378DAE6EE6A9AB4"]
+			icon: {
+				id: "pkgbadges:the_rising_badge"
+			}
+			id: "5391A58CC24DC2BF"
+			rewards: [{
+				id: "7100A1A165555FF9"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "34C7B3401780A4BB"
+				item: {
+					count: 1
+					id: "pkgbadges:the_rising_badge"
+				}
+				type: "item"
+			}]
+			x: 7.5d
+			y: 4.0d
+		}
+	]
+}

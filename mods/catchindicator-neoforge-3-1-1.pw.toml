@@ -1,0 +1,8 @@
+name = "catchindicator-neoforge-3.1.1"
+filename = "catchindicator-neoforge-3.1.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/tpTcu2PM/versions/NS8rKDli/catchindicator-neoforge-3.1.1.jar"
+hash-format = "sha1"
+hash = "2ba40b94ff9765ca62377e2de50d984aaa93b68f"

@@ -1,0 +1,8 @@
+name = "CobbleFurnies-NeoForge-1.21.1-1.2.1"
+filename = "CobbleFurnies-NeoForge-1.21.1-1.2.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/AXY1OO9m/versions/DF2yOg9I/CobbleFurnies-NeoForge-1.21.1-1.2.1.jar"
+hash-format = "sha1"
+hash = "b07d4f22bd17b3086bba2a7a807d490c23c706c0"

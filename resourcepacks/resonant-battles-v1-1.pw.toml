@@ -1,0 +1,8 @@
+name = "Resonant Battles v1.1"
+filename = "Resonant Battles v1.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/jrT7BXsi/versions/6qn33JTo/Resonant%20Battles%20v1.1.zip"
+hash-format = "sha1"
+hash = "0fe7e58f938d79b45ad0cf4a22dc2b74ac61e503"

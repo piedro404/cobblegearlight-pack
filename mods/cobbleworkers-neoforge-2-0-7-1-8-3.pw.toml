@@ -1,0 +1,8 @@
+name = "cobbleworkers-neoforge-2.0.7+1.8.3"
+filename = "cobbleworkers-neoforge-2.0.7+1.8.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/i3XVG2gn/versions/mokG6AbI/cobbleworkers-neoforge-2.0.7%2B1.8.3.jar"
+hash-format = "sha1"
+hash = "8d6e53d1ac2311e99a3ac533c061367738b98fd3"

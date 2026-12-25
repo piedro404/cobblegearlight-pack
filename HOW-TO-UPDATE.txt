@@ -1,0 +1,15 @@
+COBBLE GEARLIGHT - AUTO UPDATE (one-time setup)
+================================================
+
+1. In the Modrinth App, right-click the Cobble Gearlight instance
+   -> Edit / Instance settings -> "Launch hooks" tab.
+
+2. Enable custom launch hooks (if asked) and paste this whole line into the "Pre-launch" field:
+
+"$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/piedro404/cobblegearlight-pack/main/pack.toml
+
+3. Done. Every time you click Play, a small window checks the pack and downloads
+   only what changed. Then the game starts by itself.
+
+Never touched: your worlds, schematics, screenshots, photos and keybinds (options.txt).
+If the window shows an error, take a screenshot and send it to Pedro.

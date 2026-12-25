@@ -1,0 +1,246 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "hexagon"
+	filename: "rec_culinaria"
+	group: "5B66FA2766535A9E"
+	icon: {
+		id: "farmersdelight:cooking_pot"
+	}
+	id: "3F1BF109CEE72E58"
+	order_index: 1
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "farmersdelight:flint_knife"
+			}
+			id: "1C4857178657003F"
+			rewards: [{
+				id: "7486AAB2FBDA0441"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "1C10EBD67C1BBE85"
+				item: {
+					count: 1
+					id: "farmersdelight:flint_knife"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1C4857178657003F"]
+			icon: {
+				id: "farmersdelight:cutting_board"
+			}
+			id: "3DF2A582A2FDABC8"
+			rewards: [{
+				id: "7D1FAFA4D9E10DDB"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3548D06203FB0E98"
+				item: {
+					count: 1
+					id: "farmersdelight:cutting_board"
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1C4857178657003F"]
+			icon: {
+				id: "farmersdelight:tomato"
+			}
+			id: "7C93666BC71AAEDD"
+			rewards: [{
+				id: "5CDA97E300519F82"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "17AB6FEC82750E2D"
+				count: 8
+				item: {
+					count: 1
+					id: "farmersdelight:tomato"
+				}
+				type: "item"
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["7C93666BC71AAEDD"]
+			icon: {
+				id: "farmersdelight:rich_soil"
+			}
+			id: "75F309023163B810"
+			rewards: [{
+				id: "1531FB4901E16373"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3694D6C568E47433"
+				count: 4
+				item: {
+					count: 1
+					id: "farmersdelight:rich_soil"
+				}
+				type: "item"
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["3DF2A582A2FDABC8"]
+			icon: {
+				id: "farmersdelight:stove"
+			}
+			id: "1F8B2D47EFAEA65D"
+			rewards: [{
+				id: "197717D2A17B4B73"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3AE5722C3F328B8D"
+				item: {
+					count: 1
+					id: "farmersdelight:stove"
+				}
+				type: "item"
+			}]
+			x: 4.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1F8B2D47EFAEA65D"]
+			icon: {
+				id: "farmersdelight:cooking_pot"
+			}
+			id: "3212001928D4862F"
+			rewards: [{
+				id: "50C8517256EB6924"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "5AF32A5EEE87316F"
+				item: {
+					count: 1
+					id: "farmersdelight:cooking_pot"
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3212001928D4862F", "7C93666BC71AAEDD"]
+			icon: {
+				id: "farmersdelight:beef_stew"
+			}
+			id: "1B4BBF7CEFE97E02"
+			rewards: [{
+				id: "76B1A154D8CF58BD"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "742E39CDFB8C822F"
+				item: {
+					count: 1
+					id: "farmersdelight:beef_stew"
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1B4BBF7CEFE97E02"]
+			icon: {
+				id: "farmersdelight:roast_chicken_block"
+			}
+			id: "3DFA14F4183F787F"
+			rewards: [{
+				id: "16DC5E9F337B82C6"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "341889232A2D0B50"
+				item: {
+					count: 1
+					id: "farmersdelight:roast_chicken_block"
+				}
+				type: "item"
+			}]
+			x: 10.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["3DF2A582A2FDABC8"]
+			icon: {
+				id: "sliceanddice:slicer"
+			}
+			id: "1095989B9338A5B6"
+			rewards: [{
+				id: "10B668D6695DE8CD"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "58D7434B3B96211E"
+				item: {
+					count: 1
+					id: "sliceanddice:slicer"
+				}
+				type: "item"
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1095989B9338A5B6", "75F309023163B810"]
+			icon: {
+				id: "sliceanddice:sprinkler"
+			}
+			id: "137DB4CEE10EEF23"
+			rewards: [{
+				id: "7CEA8A283EB05E33"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "1039D1E36053F186"
+				item: {
+					count: 1
+					id: "sliceanddice:sprinkler"
+				}
+				type: "item"
+			}]
+			x: 8.0d
+			y: 1.0d
+		}
+	]
+}

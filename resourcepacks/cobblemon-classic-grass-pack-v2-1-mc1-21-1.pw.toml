@@ -1,0 +1,8 @@
+name = "Cobblemon Classic Grass Pack v2.1 MC1.21.1"
+filename = "Cobblemon Classic Grass Pack v2.1 MC1.21.1.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/vtFYGarZ/versions/k7BV0a5T/Cobblemon%20Classic%20Grass%20Pack%20v2.1%20MC1.21.1.zip"
+hash-format = "sha1"
+hash = "d4877aea86f2428b8399ae14ef00b8deb11e26de"

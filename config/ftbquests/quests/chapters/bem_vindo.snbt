@@ -1,0 +1,170 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "circle"
+	filename: "bem_vindo"
+	group: ""
+	icon: {
+		id: "ftbquests:book"
+	}
+	id: "50BE0D8D3753DB8A"
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:nether_star"
+			}
+			id: "10E76960AD9EB86E"
+			rewards: [{
+				id: "785102EE2EAD7291"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 2.0d
+			tasks: [{
+				id: "7A18D2D737728F54"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["10E76960AD9EB86E"]
+			icon: {
+				id: "minecraft:written_book"
+			}
+			id: "1F306929DD07C314"
+			rewards: [{
+				id: "3775B0B19FEC6006"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "341B4CADC606710C"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["10E76960AD9EB86E"]
+			icon: {
+				id: "cobblemon:poke_ball"
+			}
+			id: "11C048D463F41FBD"
+			rewards: [{
+				id: "16F9D2BE1A554E15"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3A1A42D240294F5B"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1F306929DD07C314"]
+			icon: {
+				id: "minecraft:white_banner"
+			}
+			id: "15036EB6520E95F3"
+			rewards: [{
+				id: "5FFDE737195BCFE5"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "543C70408377158C"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["15036EB6520E95F3"]
+			icon: {
+				id: "minecraft:shield"
+			}
+			id: "785FB086DE979FCB"
+			rewards: [{
+				id: "55EE63908A96F3B0"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3C7268204FA55107"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["11C048D463F41FBD"]
+			icon: {
+				id: "minecraft:iron_pickaxe"
+			}
+			id: "5CB57532477D580D"
+			rewards: [{
+				id: "323304CA80BDD23E"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "5104FEA8DD140B8C"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["5CB57532477D580D"]
+			icon: {
+				id: "waystones:waystone"
+			}
+			id: "38580E9521D80348"
+			rewards: [{
+				id: "3B241327BA9CA4A2"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "31812FEBC85E903F"
+				item: {
+					count: 1
+					id: "waystones:waystone"
+				}
+				type: "item"
+			}]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["10E76960AD9EB86E"]
+			icon: {
+				id: "minecraft:skeleton_skull"
+			}
+			id: "1C650EBB1591BDEA"
+			rewards: [{
+				id: "5166723E5A45212C"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "330060CBBD266A6D"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 2.0d
+		}
+	]
+}

@@ -1,0 +1,8 @@
+name = "os-cobblemon-library-neoforge-1.7.1"
+filename = "os-cobblemon-library-neoforge-1.7.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8hdkMUPs/versions/tpaR4hgi/os-cobblemon-library-neoforge-1.7.1.jar"
+hash-format = "sha1"
+hash = "10ed320f39dae58423ec2705ff57c4b62c53cf85"

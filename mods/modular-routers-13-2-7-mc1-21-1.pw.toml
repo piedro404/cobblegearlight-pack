@@ -1,0 +1,8 @@
+name = "modular-routers-13.2.7+mc1.21.1"
+filename = "modular-routers-13.2.7+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EuTS81Z3/versions/6qMDJ0mn/modular-routers-13.2.7%2Bmc1.21.1.jar"
+hash-format = "sha1"
+hash = "d67d3df00b08ea5135326cf1a063ae3032a53114"

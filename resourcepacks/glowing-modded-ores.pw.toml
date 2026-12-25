@@ -1,0 +1,8 @@
+name = "Glowing Modded Ores"
+filename = "Glowing Modded Ores.zip"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/13jHSk39/versions/3S9ggEFd/Glowing%20Modded%20Ores.zip"
+hash-format = "sha1"
+hash = "48745d9ceb5c3238a1f5a5f0078dcf3e76e6c80a"

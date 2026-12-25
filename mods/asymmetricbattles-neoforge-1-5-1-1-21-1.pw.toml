@@ -1,0 +1,8 @@
+name = "asymmetricbattles-neoforge-1.5.1+1.21.1"
+filename = "asymmetricbattles-neoforge-1.5.1+1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sI88vVWl/versions/qmacUjHK/asymmetricbattles-neoforge-1.5.1%2B1.21.1.jar"
+hash-format = "sha1"
+hash = "e46db6269dae4eb00d2af446ed5efbfe4753d321"

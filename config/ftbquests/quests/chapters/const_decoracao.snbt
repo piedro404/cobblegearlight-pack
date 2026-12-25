@@ -1,0 +1,90 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "square"
+	filename: "const_decoracao"
+	group: "54ECFB02E018FC0F"
+	icon: {
+		id: "minecraft:red_bed"
+	}
+	id: "50389C01DCBE8663"
+	order_index: 2
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "minecraft:oak_door"
+			}
+			id: "7B191B6961E00BA7"
+			rewards: [{
+				id: "7D8C56FBDCEB022D"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "5991AA2FC3A2549A"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["7B191B6961E00BA7"]
+			icon: {
+				id: "minecraft:white_bed"
+			}
+			id: "58504585AB2C81E0"
+			rewards: [{
+				id: "7575ECD22683C663"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3900F8B3301EB3E5"
+				type: "checkmark"
+			}]
+			x: 2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["7B191B6961E00BA7"]
+			icon: {
+				id: "minecraft:lantern"
+			}
+			id: "59AF6572E0134910"
+			rewards: [{
+				id: "5C96391A069A5516"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "363B2C4543492870"
+				type: "checkmark"
+			}]
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["59AF6572E0134910"]
+			icon: {
+				id: "minecraft:white_wool"
+			}
+			id: "307376D81A5F7E59"
+			rewards: [{
+				id: "56F81E869F841122"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7A79AEC118048623"
+				type: "checkmark"
+			}]
+			x: -4.0d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,156 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: "gear"
+	filename: "final_nucleo"
+	group: "5A05BB47B956A032"
+	icon: {
+		id: "kubejs:nucleo_gearlight"
+	}
+	id: "5FACACB24D7EA5FB"
+	order_index: 0
+	progression_mode: "flexible"
+	quest_links: [ ]
+	quests: [
+		{
+			icon: {
+				id: "kubejs:engrenagem_do_horizonte"
+			}
+			id: "75A402395C7ED746"
+			rewards: [{
+				id: "36B8B149BDDDE102"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			size: 1.5d
+			tasks: [{
+				id: "1A59F5DF9894C861"
+				item: {
+					count: 1
+					id: "kubejs:engrenagem_do_horizonte"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: -3.5d
+		}
+		{
+			icon: {
+				id: "minecraft:gold_nugget"
+			}
+			id: "36F36239C8285BF2"
+			rewards: [{
+				id: "5485764248ED2E98"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "129AD8620149FC56"
+				type: "checkmark"
+			}]
+			x: -3.5d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "minecraft:netherite_ingot"
+			}
+			id: "300D9EAC7C2CAB98"
+			rewards: [{
+				id: "5652063066F3F930"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "3A63C74AA8C8DDF9"
+				count: 12
+				item: {
+					count: 1
+					id: "minecraft:netherite_ingot"
+				}
+				type: "item"
+			}]
+			x: -3.5d
+			y: 1.5d
+		}
+		{
+			icon: {
+				id: "ae2:singularity"
+			}
+			id: "116F8A869CB4A3A7"
+			rewards: [{
+				id: "7D7311FB1AB41360"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "73A9C3DA7B1A00D9"
+				type: "checkmark"
+			}]
+			x: 0.0d
+			y: 3.5d
+		}
+		{
+			icon: {
+				id: "cobblemon:master_ball"
+			}
+			id: "5E77CE14ABF22F82"
+			rewards: [{
+				id: "13D4C253A46998AA"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "191059EB2BFE8AA4"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: -1.5d
+		}
+		{
+			icon: {
+				id: "powah:crystal_nitro"
+			}
+			id: "1F805CB41CC51CDC"
+			rewards: [{
+				id: "36C7344461099122"
+				type: "xp_levels"
+				xp_levels: 3
+			}]
+			size: 1.0d
+			tasks: [{
+				id: "7B72A7CB46D50796"
+				type: "checkmark"
+			}]
+			x: 3.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["75A402395C7ED746", "36F36239C8285BF2", "300D9EAC7C2CAB98", "116F8A869CB4A3A7", "5E77CE14ABF22F82", "1F805CB41CC51CDC"]
+			icon: {
+				id: "kubejs:nucleo_gearlight"
+			}
+			id: "33A6C7DCDDCEB37D"
+			rewards: [{
+				id: "7C138C0507659699"
+				type: "xp_levels"
+				xp_levels: 100
+			}]
+			shape: "gear"
+			size: 3.0d
+			tasks: [{
+				id: "37BE9401DDF64F8F"
+				item: {
+					count: 1
+					id: "kubejs:nucleo_gearlight"
+				}
+				type: "item"
+			}]
+			x: 0.0d
+			y: 0.0d
+		}
+	]
+}

@@ -1,0 +1,8 @@
+name = "pokebike-neoforge-1.21.1-4.1"
+filename = "pokebike-neoforge-1.21.1-4.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/8eqU62OI/versions/zT6NmonI/pokebike-neoforge-1.21.1-4.1.jar"
+hash-format = "sha1"
+hash = "8c0fcb00fddf12636d245765f4bf4c34b62d6a6a"

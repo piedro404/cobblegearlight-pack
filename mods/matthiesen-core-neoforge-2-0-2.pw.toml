@@ -1,0 +1,8 @@
+name = "matthiesen-core-neoforge-2.0.2"
+filename = "matthiesen-core-neoforge-2.0.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/sqEZOmQo/versions/okLAwD2I/matthiesen-core-neoforge-2.0.2.jar"
+hash-format = "sha1"
+hash = "a1836970bf1ba0908737be29752de4f994fd45a1"

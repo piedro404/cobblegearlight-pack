@@ -1,0 +1,600 @@
+{
+	chapter_group.32DF579D7ECA8182.title: "World"
+	chapter_group.54ECFB02E018FC0F.title: "Building"
+	chapter_group.3771BC83752FFBBC.title: "Cobblemon"
+	chapter_group.135FA8C8A5C2F2B7.title: "Technology"
+	chapter_group.5B66FA2766535A9E.title: "Resources \\& Farming"
+	chapter_group.79938D146663B5A8.title: "Utilities"
+	chapter_group.5A05BB47B956A032.title: "The Gearlight Core"
+	chapter.50BE0D8D3753DB8A.title: "Welcome"
+	chapter.50C9504220DAB6F9.title: "Exploration"
+	chapter.59FE9555C2BA9141.title: "Building Tools"
+	chapter.3B4D0FB955F7AE83.title: "Blocks \\& Shapes"
+	chapter.50389C01DCBE8663.title: "Furniture \\& Decoration"
+	chapter.7AB2E3633D2B57EE.title: "The Journey"
+	chapter.5A43B91CC1F8048D.title: "Breeding"
+	chapter.3BE8836E521F2F10.title: "Gyms \\& Legendaries"
+	chapter.1C78C21E0DEA05E0.title: "Legendaries (optional)"
+	chapter.785218F60732C2D6.title: "Create"
+	chapter.7F12CDAC03CC7766.title: "Mekanism"
+	chapter.559E8049058152A3.title: "Applied Energistics 2"
+	chapter.11D16046F7E36A1D.title: "Power \\& Logistics"
+	chapter.542791F198A13BDA.title: "Plants \\& Seeds"
+	chapter.3F1BF109CEE72E58.title: "Cooking"
+	chapter.10CD57CC101B33AE.title: "Base \\& Comfort"
+	chapter.7BC701DDDF117047.title: "Travel \\& fun"
+	chapter.76816A008A01CE73.title: "Mobs \\& Spawners"
+	chapter.5FACACB24D7EA5FB.title: "The Gearlight Core"
+	quest.10E76960AD9EB86E.title: "Welcome to Cobble Gearlight!"
+	quest.10E76960AD9EB86E.quest_desc: ["Pokémon, machines, building and a beautiful world to explore with your friends.", "", "Quests are a &eguide&r, not an obligation. Each chapter has tips about its mods.", "", "The final goal is the &6Gearlight Core&r: check the last group in the list."]
+	quest.1F306929DD07C314.title: "Trainer's Book"
+	quest.1F306929DD07C314.quest_desc: ["You got the &eTrainer's Book&r with the basic keys and the credits.", "", "Lost it? Type &a/book&r. Key list: &a/keys&r."]
+	quest.11C048D463F41FBD.title: "Choose your starter"
+	quest.11C048D463F41FBD.quest_desc: ["Press &eM&r and choose your starter Pokémon.", "", "&eR&r sends out and recalls your party Pokémon; &e↑ ↓&r switch the selected one."]
+	quest.15036EB6520E95F3.title: "Make a team"
+	quest.15036EB6520E95F3.quest_desc: ["In your inventory (&eE&r), top-left corner: the &eTeam&r button.", "", "With a team, quest progress and land claims are shared."]
+	quest.785FB086DE979FCB.title: "Protect your base"
+	quest.785FB086DE979FCB.quest_desc: ["FTB &eMap&r button in the inventory: drag on the map to claim chunks.", "", "Shift + click force-loads a chunk: your machines keep running while you are away."]
+	quest.5CB57532477D580D.title: "Fast mining"
+	quest.5CB57532477D580D.quest_desc: ["Hold &e`&r (left of 1) and break a block: the whole vein comes with it.", "", "&e← →&r change the shape (tunnel, square, staircase)."]
+	quest.38580E9521D80348.title: "Waystones"
+	quest.38580E9521D80348.quest_desc: ["Waystones found in villages and structures become teleport points.", "", "Craft one at your base so everyone can get home."]
+	quest.1C650EBB1591BDEA.title: "If you die"
+	quest.1C650EBB1591BDEA.quest_desc: ["Your items are kept in a &egrave&r where you died. Click it to get everything back."]
+	quest.7E45C6C437D7807D.title: "Pasture Block"
+	quest.7E45C6C437D7807D.quest_desc: ["Two compatible Pokémon in a &ePasture Block&r make &eeggs&r: same egg group and opposite genders, or a Ditto."]
+	quest.13719191D7CF6BB8.title: "Hatching eggs"
+	quest.13719191D7CF6BB8.quest_desc: ["Carry the egg in your inventory and walk. Pokémon with Flame Body speed it up."]
+	quest.792157933F24911F.title: "Everstone"
+	quest.792157933F24911F.quest_desc: ["A parent holding an &eEverstone&r passes its &enature&r to the baby."]
+	quest.7210D93FC7784351.title: "Destiny Knot"
+	quest.7210D93FC7784351.quest_desc: ["A parent holding a &eDestiny Knot&r passes 5 of the 6 &eIVs&r to the baby.", "", "This is the road to the perfect Pokémon."]
+	quest.3FB259BECEAF9C9C.title: "Shiny hunting"
+	quest.3FB259BECEAF9C9C.quest_desc: ["Breeding lots of eggs raises your shiny odds. Shiny spotted? It shows up in chat!"]
+	quest.3378DAE6EE6A9AB4.title: "The gyms"
+	quest.3378DAE6EE6A9AB4.quest_desc: ["Kanto gyms (plus Blackthorn) appear around the world. Beat the leader to earn their &ebadge&r.", "", "&eExplorer's Compass&r helps you find them. Bring a balanced team!"]
+	quest.73A8410C0270544D.title: "The 8 badges"
+	quest.73A8410C0270544D.quest_desc: ["Collect the &e8 badges&r: Boulder, Cascade, Thunder, Rainbow, Soul, Marsh, Volcano and Rising. They are the &68 teeth&r of the Gearlight Core."]
+	quest.78609694DE475203.title: "Raids"
+	quest.78609694DE475203.quest_desc: ["Raid dens hold strong Pokémon. Bring the group to beat them and earn rare rewards."]
+	quest.18D39AE0CC5FACB0.title: "Mega Evolution"
+	quest.18D39AE0CC5FACB0.quest_desc: ["With the &eKey Stone&r and the right &emega stone&r on your Pokémon, press &eY&r in battle."]
+	quest.31062D4EF6249B6C.title: "Legendary monuments"
+	quest.31062D4EF6249B6C.quest_desc: ["Monuments around the world ask for special items to summon a legendary. Read the signs and explore together."]
+	quest.7AF76DFADFB94E61.title: "Boulder Badge"
+	quest.7AF76DFADFB94E61.quest_desc: ["Beat &eBrock&r at the gym to earn the Boulder Badge."]
+	quest.7F7BA8C360A944FE.title: "Cascade Badge"
+	quest.7F7BA8C360A944FE.quest_desc: ["Beat &eMisty&r at the gym to earn the Cascade Badge."]
+	quest.7ABEE8FB8850B24F.title: "Thunder Badge"
+	quest.7ABEE8FB8850B24F.quest_desc: ["Beat &eLt. Surge&r at the gym to earn the Thunder Badge."]
+	quest.1C293ECD16BEBD7B.title: "Rainbow Badge"
+	quest.1C293ECD16BEBD7B.quest_desc: ["Beat &eErika&r at the gym to earn the Rainbow Badge."]
+	quest.7E6008E1DCB3849C.title: "Soul Badge"
+	quest.7E6008E1DCB3849C.quest_desc: ["Beat &eKoga&r at the gym to earn the Soul Badge."]
+	quest.1DBACB9EB9FA4903.title: "Marsh Badge"
+	quest.1DBACB9EB9FA4903.quest_desc: ["Beat &eSabrina&r at the gym to earn the Marsh Badge."]
+	quest.323A92A492C8C2C9.title: "Volcano Badge"
+	quest.323A92A492C8C2C9.quest_desc: ["Beat &eBlaine&r at the gym to earn the Volcano Badge."]
+	quest.5391A58CC24DC2BF.title: "Rising Badge"
+	quest.5391A58CC24DC2BF.quest_desc: ["Beat &eClair&r at the gym to earn the Rising Badge."]
+	quest.1C2670F7441ADE28.title: "First catches"
+	quest.1C2670F7441ADE28.quest_desc: ["Weaken the Pokémon in battle and throw the Poké Ball with &eR&r... or click with the ball in hand.", "", "Status like sleep and paralysis raise the catch rate."]
+	quest.52DAE4DD5353816C.title: "Great Ball"
+	quest.52DAE4DD5353816C.quest_desc: ["Better catch rate. Balls are made from &eApricorns&r: fruits that grow on their own trees."]
+	quest.1EEC31D0D0FD7059.title: "Ultra Ball"
+	quest.1EEC31D0D0FD7059.quest_desc: ["Even better. Plant Apricorns near your base so you never run out."]
+	quest.7086ACB76F39C706.title: "Healing Machine"
+	quest.7086ACB76F39C706.quest_desc: ["Heals your whole party. Put one at your base and another where you explore."]
+	quest.166ABB485CCAC4CC.title: "PC"
+	quest.166ABB485CCAC4CC.quest_desc: ["Stores the Pokémon not in your party. Build one at your base."]
+	quest.7EE729A11E71EE4C.title: "Pokémon radar"
+	quest.7EE729A11E71EE4C.quest_desc: ["The &ePokéNav&r shows which Pokémon spawn where you are and their conditions (time, weather, biome).", "", "Legendary and shiny alerts show up in chat for everyone."]
+	quest.19989E37B7E24966.title: "Working Pokémon"
+	quest.19989E37B7E24966.quest_desc: ["Pokémon in a &ePasture Block&r can work: harvesting, chopping wood, carrying items to chests.", "", "The Pokémon's type decides its job."]
+	quest.786BC977BA8D7096.title: "Ten catches"
+	quest.786BC977BA8D7096.quest_desc: ["Catch &e10 Pokémon&r of any species."]
+	quest.7539225189B72DA8.title: "Collector"
+	quest.7539225189B72DA8.quest_desc: ["Catch &e50 Pokémon&r. The PC stores whoever does not fit in your party."]
+	quest.3A2309096B506FB0.title: "Pokémon Master"
+	quest.3A2309096B506FB0.quest_desc: ["Catch &e151 Pokémon&r. A tribute to the first Pokédex."]
+	quest.12A7289121B859DA.title: "PokéNav"
+	quest.12A7289121B859DA.quest_desc: ["The &ePokéNav&r (CobbleNav) is the trainer's \"phone\": shows what spawns near you, tracks species and remembers what you have seen.", "", "Recipe in JEI; hold it and use it to open."]
+	quest.3A5A29D07347D18C.title: "Smartphone"
+	quest.3A5A29D07347D18C.quest_desc: ["The &eSmartphone&r opens your &ePC&r from anywhere and heals your party (with a cooldown). Very handy on long trips."]
+	quest.5286A858BE57AF94.title: "Pokédex"
+	quest.5286A858BE57AF94.quest_desc: ["Every catch registers the species. The Pokédex shows spawn places and times for everything you have seen."]
+	quest.317612769531FC7C.title: "Type master"
+	quest.317612769531FC7C.quest_desc: ["Catch a Pokémon of &eeach of the 18 types&r. The quests below complete by themselves when you catch one.", "", "Tip: each biome favors different types (snow = ice, desert = ground, caves = rock/ghost, night = dark)."]
+	quest.1FF690B40C992056.title: "Normal type"
+	quest.1FF690B40C992056.quest_desc: ["Catch a &eNormal&r-type Pokémon."]
+	quest.79DD1B25FF6FC18E.title: "Fire type"
+	quest.79DD1B25FF6FC18E.quest_desc: ["Catch a &eFire&r-type Pokémon."]
+	quest.1C537E316DCE86FE.title: "Water type"
+	quest.1C537E316DCE86FE.quest_desc: ["Catch a &eWater&r-type Pokémon."]
+	quest.73702CE52B6414D8.title: "Grass type"
+	quest.73702CE52B6414D8.quest_desc: ["Catch a &eGrass&r-type Pokémon."]
+	quest.3322D099D6F53104.title: "Electric type"
+	quest.3322D099D6F53104.quest_desc: ["Catch a &eElectric&r-type Pokémon."]
+	quest.185AC83A0D4E6A5B.title: "Ice type"
+	quest.185AC83A0D4E6A5B.quest_desc: ["Catch a &eIce&r-type Pokémon."]
+	quest.79BBCFB28F35BA32.title: "Fighting type"
+	quest.79BBCFB28F35BA32.quest_desc: ["Catch a &eFighting&r-type Pokémon."]
+	quest.54CBB40418DC49A2.title: "Poison type"
+	quest.54CBB40418DC49A2.quest_desc: ["Catch a &ePoison&r-type Pokémon."]
+	quest.322930C175CBBC75.title: "Ground type"
+	quest.322930C175CBBC75.quest_desc: ["Catch a &eGround&r-type Pokémon."]
+	quest.758039AABD4BC7E6.title: "Flying type"
+	quest.758039AABD4BC7E6.quest_desc: ["Catch a &eFlying&r-type Pokémon."]
+	quest.5CFC50811128CED8.title: "Psychic type"
+	quest.5CFC50811128CED8.quest_desc: ["Catch a &ePsychic&r-type Pokémon."]
+	quest.3BF0B54716786ED0.title: "Bug type"
+	quest.3BF0B54716786ED0.quest_desc: ["Catch a &eBug&r-type Pokémon."]
+	quest.5BA344138FA7D686.title: "Rock type"
+	quest.5BA344138FA7D686.quest_desc: ["Catch a &eRock&r-type Pokémon."]
+	quest.3EB527BBB8D7BFAA.title: "Ghost type"
+	quest.3EB527BBB8D7BFAA.quest_desc: ["Catch a &eGhost&r-type Pokémon."]
+	quest.71D8CB5FA234ED1D.title: "Dragon type"
+	quest.71D8CB5FA234ED1D.quest_desc: ["Catch a &eDragon&r-type Pokémon."]
+	quest.1C9A8D6C0EAD872F.title: "Dark type"
+	quest.1C9A8D6C0EAD872F.quest_desc: ["Catch a &eDark&r-type Pokémon."]
+	quest.722208C638923794.title: "Steel type"
+	quest.722208C638923794.quest_desc: ["Catch a &eSteel&r-type Pokémon."]
+	quest.1A5F46A03C616F5F.title: "Fairy type"
+	quest.1A5F46A03C616F5F.quest_desc: ["Catch a &eFairy&r-type Pokémon."]
+	quest.35054137CE9FA136.title: "Shiny!"
+	quest.35054137CE9FA136.quest_desc: ["Catch a &6shiny&r Pokémon. Truly rare: keep it safe in the PC."]
+	quest.1AD7DE7382E3BE7A.title: "Poké Balls with Create"
+	quest.1AD7DE7382E3BE7A.quest_desc: ["Like All the Mons, Poké Balls &edo not come from the crafting table&r: they are assembled with &eCreate&r (press, deployer and sequenced assembly).", "", "Check each ball in JEI (press &eR&r on it). Start with the Create chapter!"]
+	quest.50877ABDF49EE2FF.title: "Legendary hunt"
+	quest.50877ABDF49EE2FF.quest_desc: ["&7Optional chapter:&r it does not count toward the Core. It is just for the collection.", "", "Every region is open from the start: no \"finish Kanto first\" lock.", "", "Legendaries show up at monuments (with special items), raids and rare events. Bring plenty of Ultra Balls and status moves (sleep/paralysis)."]
+	quest.5A766138D3C07A3F.title: "Articuno"
+	quest.5A766138D3C07A3F.quest_desc: ["Catch &eArticuno&r (Kanto)."]
+	quest.7940B078336A2915.title: "Zapdos"
+	quest.7940B078336A2915.quest_desc: ["Catch &eZapdos&r (Kanto)."]
+	quest.1C7637F807F7FBF9.title: "Moltres"
+	quest.1C7637F807F7FBF9.quest_desc: ["Catch &eMoltres&r (Kanto)."]
+	quest.7BAB52304BB54ACE.title: "Mewtwo"
+	quest.7BAB52304BB54ACE.quest_desc: ["Catch &eMewtwo&r (Kanto)."]
+	quest.5BD5BF45E3411F80.title: "Mew"
+	quest.5BD5BF45E3411F80.quest_desc: ["Catch &eMew&r (Kanto)."]
+	quest.791DD93778727862.title: "Raikou"
+	quest.791DD93778727862.quest_desc: ["Catch &eRaikou&r (Johto)."]
+	quest.1F07B80D71D66D0F.title: "Entei"
+	quest.1F07B80D71D66D0F.quest_desc: ["Catch &eEntei&r (Johto)."]
+	quest.1491D4557E3AD0EF.title: "Suicune"
+	quest.1491D4557E3AD0EF.quest_desc: ["Catch &eSuicune&r (Johto)."]
+	quest.32B6AFC7279AF081.title: "Lugia"
+	quest.32B6AFC7279AF081.quest_desc: ["Catch &eLugia&r (Johto)."]
+	quest.54BB71E0CF25C222.title: "Ho-Oh"
+	quest.54BB71E0CF25C222.quest_desc: ["Catch &eHo-Oh&r (Johto)."]
+	quest.57799E09CF9CA43A.title: "Celebi"
+	quest.57799E09CF9CA43A.quest_desc: ["Catch &eCelebi&r (Johto)."]
+	quest.3CAF7104EA52C834.title: "Regirock"
+	quest.3CAF7104EA52C834.quest_desc: ["Catch &eRegirock&r (Hoenn)."]
+	quest.15D034A775150702.title: "Regice"
+	quest.15D034A775150702.quest_desc: ["Catch &eRegice&r (Hoenn)."]
+	quest.54DD1A1D03E34130.title: "Registeel"
+	quest.54DD1A1D03E34130.quest_desc: ["Catch &eRegisteel&r (Hoenn)."]
+	quest.1F2469C35112C1CC.title: "Latias"
+	quest.1F2469C35112C1CC.quest_desc: ["Catch &eLatias&r (Hoenn)."]
+	quest.1692E16A2D8431BB.title: "Latios"
+	quest.1692E16A2D8431BB.quest_desc: ["Catch &eLatios&r (Hoenn)."]
+	quest.1680559CEF61CDE8.title: "Kyogre"
+	quest.1680559CEF61CDE8.quest_desc: ["Catch &eKyogre&r (Hoenn)."]
+	quest.5D0F63F1C78F4C07.title: "Groudon"
+	quest.5D0F63F1C78F4C07.quest_desc: ["Catch &eGroudon&r (Hoenn)."]
+	quest.599CE61177A72533.title: "Rayquaza"
+	quest.599CE61177A72533.quest_desc: ["Catch &eRayquaza&r (Hoenn)."]
+	quest.334CFEFA9F4D12BE.title: "Jirachi"
+	quest.334CFEFA9F4D12BE.quest_desc: ["Catch &eJirachi&r (Hoenn)."]
+	quest.175451D0C23EAFBC.title: "Deoxys"
+	quest.175451D0C23EAFBC.quest_desc: ["Catch &eDeoxys&r (Hoenn)."]
+	quest.1986AED106428A1E.title: "Uxie"
+	quest.1986AED106428A1E.quest_desc: ["Catch &eUxie&r (Sinnoh)."]
+	quest.514BE071F840A551.title: "Mesprit"
+	quest.514BE071F840A551.quest_desc: ["Catch &eMesprit&r (Sinnoh)."]
+	quest.366C4590D5F7A1D4.title: "Azelf"
+	quest.366C4590D5F7A1D4.quest_desc: ["Catch &eAzelf&r (Sinnoh)."]
+	quest.73315BCD1E8B279D.title: "Dialga"
+	quest.73315BCD1E8B279D.quest_desc: ["Catch &eDialga&r (Sinnoh)."]
+	quest.51CFF911B7125CA6.title: "Palkia"
+	quest.51CFF911B7125CA6.quest_desc: ["Catch &ePalkia&r (Sinnoh)."]
+	quest.758FFCE0C6ED1D75.title: "Heatran"
+	quest.758FFCE0C6ED1D75.quest_desc: ["Catch &eHeatran&r (Sinnoh)."]
+	quest.7EF1173318756E1E.title: "Regigigas"
+	quest.7EF1173318756E1E.quest_desc: ["Catch &eRegigigas&r (Sinnoh)."]
+	quest.394278DAB9AAC87D.title: "Giratina"
+	quest.394278DAB9AAC87D.quest_desc: ["Catch &eGiratina&r (Sinnoh)."]
+	quest.12AF6760A133E177.title: "Cresselia"
+	quest.12AF6760A133E177.quest_desc: ["Catch &eCresselia&r (Sinnoh)."]
+	quest.70FEAFC2048ECC8B.title: "Phione"
+	quest.70FEAFC2048ECC8B.quest_desc: ["Catch &ePhione&r (Sinnoh)."]
+	quest.3BF449F4704D8ED5.title: "Manaphy"
+	quest.3BF449F4704D8ED5.quest_desc: ["Catch &eManaphy&r (Sinnoh)."]
+	quest.100E169AEAF437E1.title: "Darkrai"
+	quest.100E169AEAF437E1.quest_desc: ["Catch &eDarkrai&r (Sinnoh)."]
+	quest.5A131010C395D359.title: "Shaymin"
+	quest.5A131010C395D359.quest_desc: ["Catch &eShaymin&r (Sinnoh)."]
+	quest.1F1EB1FE9C5ABE1F.title: "Arceus"
+	quest.1F1EB1FE9C5ABE1F.quest_desc: ["Catch &eArceus&r (Sinnoh)."]
+	quest.1C2A661D7D1C7FD2.title: "Victini"
+	quest.1C2A661D7D1C7FD2.quest_desc: ["Catch &eVictini&r (Unova)."]
+	quest.3EC0FA40F91058FE.title: "Cobalion"
+	quest.3EC0FA40F91058FE.quest_desc: ["Catch &eCobalion&r (Unova)."]
+	quest.31C2640B62961508.title: "Terrakion"
+	quest.31C2640B62961508.quest_desc: ["Catch &eTerrakion&r (Unova)."]
+	quest.7A24C431EF24F625.title: "Virizion"
+	quest.7A24C431EF24F625.quest_desc: ["Catch &eVirizion&r (Unova)."]
+	quest.3F0606B57A161C33.title: "Tornadus"
+	quest.3F0606B57A161C33.quest_desc: ["Catch &eTornadus&r (Unova)."]
+	quest.37726605A572F184.title: "Thundurus"
+	quest.37726605A572F184.quest_desc: ["Catch &eThundurus&r (Unova)."]
+	quest.7B9B8D8BCC686C82.title: "Reshiram"
+	quest.7B9B8D8BCC686C82.quest_desc: ["Catch &eReshiram&r (Unova)."]
+	quest.5270191C17F05FA4.title: "Zekrom"
+	quest.5270191C17F05FA4.quest_desc: ["Catch &eZekrom&r (Unova)."]
+	quest.37F72219624B9C4F.title: "Landorus"
+	quest.37F72219624B9C4F.quest_desc: ["Catch &eLandorus&r (Unova)."]
+	quest.38B36D0E9AD2AFDA.title: "Kyurem"
+	quest.38B36D0E9AD2AFDA.quest_desc: ["Catch &eKyurem&r (Unova)."]
+	quest.5F6B6AA94D2C2CE3.title: "Keldeo"
+	quest.5F6B6AA94D2C2CE3.quest_desc: ["Catch &eKeldeo&r (Unova)."]
+	quest.3A04A71A1B3CE649.title: "Meloetta"
+	quest.3A04A71A1B3CE649.quest_desc: ["Catch &eMeloetta&r (Unova)."]
+	quest.308A961BB827DE7D.title: "Genesect"
+	quest.308A961BB827DE7D.quest_desc: ["Catch &eGenesect&r (Unova)."]
+	quest.1A97E9A8CD802F84.title: "Xerneas"
+	quest.1A97E9A8CD802F84.quest_desc: ["Catch &eXerneas&r (Kalos)."]
+	quest.129BE734ADA314E2.title: "Yveltal"
+	quest.129BE734ADA314E2.quest_desc: ["Catch &eYveltal&r (Kalos)."]
+	quest.136D92A75C5FDAE2.title: "Zygarde"
+	quest.136D92A75C5FDAE2.quest_desc: ["Catch &eZygarde&r (Kalos)."]
+	quest.37CF8E6D299A6835.title: "Diancie"
+	quest.37CF8E6D299A6835.quest_desc: ["Catch &eDiancie&r (Kalos)."]
+	quest.553A5DBC5073A453.title: "Hoopa"
+	quest.553A5DBC5073A453.quest_desc: ["Catch &eHoopa&r (Kalos)."]
+	quest.52AE46DA0D687006.title: "Volcanion"
+	quest.52AE46DA0D687006.quest_desc: ["Catch &eVolcanion&r (Kalos)."]
+	quest.799324A33F7237FD.title: "Type: Null"
+	quest.799324A33F7237FD.quest_desc: ["Catch &eType: Null&r (Alola)."]
+	quest.1C2CC3311A3C8CAF.title: "Silvally"
+	quest.1C2CC3311A3C8CAF.quest_desc: ["Catch &eSilvally&r (Alola)."]
+	quest.1380EE15F5A60FEC.title: "Tapu Koko"
+	quest.1380EE15F5A60FEC.quest_desc: ["Catch &eTapu Koko&r (Alola)."]
+	quest.1BDB2862C3DAA8B5.title: "Tapu Lele"
+	quest.1BDB2862C3DAA8B5.quest_desc: ["Catch &eTapu Lele&r (Alola)."]
+	quest.58E638E087A49651.title: "Tapu Bulu"
+	quest.58E638E087A49651.quest_desc: ["Catch &eTapu Bulu&r (Alola)."]
+	quest.555F84211E552396.title: "Tapu Fini"
+	quest.555F84211E552396.quest_desc: ["Catch &eTapu Fini&r (Alola)."]
+	quest.7D426813E45F62B5.title: "Cosmog"
+	quest.7D426813E45F62B5.quest_desc: ["Catch &eCosmog&r (Alola)."]
+	quest.58AC67D05EAE3789.title: "Solgaleo"
+	quest.58AC67D05EAE3789.quest_desc: ["Catch &eSolgaleo&r (Alola)."]
+	quest.5619B4FBADCF68F5.title: "Lunala"
+	quest.5619B4FBADCF68F5.quest_desc: ["Catch &eLunala&r (Alola)."]
+	quest.59D63E8617B9D9FF.title: "Necrozma"
+	quest.59D63E8617B9D9FF.quest_desc: ["Catch &eNecrozma&r (Alola)."]
+	quest.3769AB6AA813D5F9.title: "Magearna"
+	quest.3769AB6AA813D5F9.quest_desc: ["Catch &eMagearna&r (Alola)."]
+	quest.5BBA470E1B12FBC3.title: "Marshadow"
+	quest.5BBA470E1B12FBC3.quest_desc: ["Catch &eMarshadow&r (Alola)."]
+	quest.5D6B719A45610218.title: "Zeraora"
+	quest.5D6B719A45610218.quest_desc: ["Catch &eZeraora&r (Alola)."]
+	quest.56D98BD593F7B707.title: "Meltan"
+	quest.56D98BD593F7B707.quest_desc: ["Catch &eMeltan&r (Alola)."]
+	quest.72A6E39DAAFD8B28.title: "Melmetal"
+	quest.72A6E39DAAFD8B28.quest_desc: ["Catch &eMelmetal&r (Alola)."]
+	quest.7A04187E87E3DDD7.title: "Zacian"
+	quest.7A04187E87E3DDD7.quest_desc: ["Catch &eZacian&r (Galar)."]
+	quest.5B90AB8AC05348C0.title: "Zamazenta"
+	quest.5B90AB8AC05348C0.quest_desc: ["Catch &eZamazenta&r (Galar)."]
+	quest.52C9BAAA5D772357.title: "Eternatus"
+	quest.52C9BAAA5D772357.quest_desc: ["Catch &eEternatus&r (Galar)."]
+	quest.799726027D857E79.title: "Kubfu"
+	quest.799726027D857E79.quest_desc: ["Catch &eKubfu&r (Galar)."]
+	quest.3FD608A826F40BF2.title: "Urshifu"
+	quest.3FD608A826F40BF2.quest_desc: ["Catch &eUrshifu&r (Galar)."]
+	quest.30DE29F018FDC354.title: "Regieleki"
+	quest.30DE29F018FDC354.quest_desc: ["Catch &eRegieleki&r (Galar)."]
+	quest.7AC278B95212AA43.title: "Regidrago"
+	quest.7AC278B95212AA43.quest_desc: ["Catch &eRegidrago&r (Galar)."]
+	quest.1C7F80802EEB7574.title: "Glastrier"
+	quest.1C7F80802EEB7574.quest_desc: ["Catch &eGlastrier&r (Galar)."]
+	quest.39A7A30251C2BFFD.title: "Spectrier"
+	quest.39A7A30251C2BFFD.quest_desc: ["Catch &eSpectrier&r (Galar)."]
+	quest.386DD19C02B5D805.title: "Calyrex"
+	quest.386DD19C02B5D805.quest_desc: ["Catch &eCalyrex&r (Galar)."]
+	quest.7FB180711D13E3CA.title: "Zarude"
+	quest.7FB180711D13E3CA.quest_desc: ["Catch &eZarude&r (Galar)."]
+	quest.36E11F77B8E04AFD.title: "Enamorus"
+	quest.36E11F77B8E04AFD.quest_desc: ["Catch &eEnamorus&r (Galar)."]
+	quest.3C575768FEB50048.title: "Ting-Lu"
+	quest.3C575768FEB50048.quest_desc: ["Catch &eTing-Lu&r (Paldea)."]
+	quest.15549C4EF5125850.title: "Chien-Pao"
+	quest.15549C4EF5125850.quest_desc: ["Catch &eChien-Pao&r (Paldea)."]
+	quest.3F1403873029AB46.title: "Wo-Chien"
+	quest.3F1403873029AB46.quest_desc: ["Catch &eWo-Chien&r (Paldea)."]
+	quest.31BF63A9DBB1E9F2.title: "Chi-Yu"
+	quest.31BF63A9DBB1E9F2.quest_desc: ["Catch &eChi-Yu&r (Paldea)."]
+	quest.313F45ADD581CE48.title: "Koraidon"
+	quest.313F45ADD581CE48.quest_desc: ["Catch &eKoraidon&r (Paldea)."]
+	quest.332E53A30494D14F.title: "Miraidon"
+	quest.332E53A30494D14F.quest_desc: ["Catch &eMiraidon&r (Paldea)."]
+	quest.5E158784C869E938.title: "Walking Wake"
+	quest.5E158784C869E938.quest_desc: ["Catch &eWalking Wake&r (Paldea)."]
+	quest.72EF6875AAE1C187.title: "Iron Leaves"
+	quest.72EF6875AAE1C187.quest_desc: ["Catch &eIron Leaves&r (Paldea)."]
+	quest.3D24FE5AA30A71AD.title: "Okidogi"
+	quest.3D24FE5AA30A71AD.quest_desc: ["Catch &eOkidogi&r (Paldea)."]
+	quest.1AEF5649F7F4AE18.title: "Munkidori"
+	quest.1AEF5649F7F4AE18.quest_desc: ["Catch &eMunkidori&r (Paldea)."]
+	quest.33DA55B3372685E1.title: "Fezandipiti"
+	quest.33DA55B3372685E1.quest_desc: ["Catch &eFezandipiti&r (Paldea)."]
+	quest.55C2C4CC17832FF0.title: "Ogerpon"
+	quest.55C2C4CC17832FF0.quest_desc: ["Catch &eOgerpon&r (Paldea)."]
+	quest.79E2988D2F878A48.title: "Terapagos"
+	quest.79E2988D2F878A48.quest_desc: ["Catch &eTerapagos&r (Paldea)."]
+	quest.744537E4DAC6227D.title: "Pecharunt"
+	quest.744537E4DAC6227D.quest_desc: ["Catch &ePecharunt&r (Paldea)."]
+	quest.3230399075B517B2.title: "Gouging Fire"
+	quest.3230399075B517B2.quest_desc: ["Catch &eGouging Fire&r (Paldea)."]
+	quest.3AE154D114A9EFF1.title: "Raging Bolt"
+	quest.3AE154D114A9EFF1.quest_desc: ["Catch &eRaging Bolt&r (Paldea)."]
+	quest.7F074804F8851591.title: "Iron Boulder"
+	quest.7F074804F8851591.quest_desc: ["Catch &eIron Boulder&r (Paldea)."]
+	quest.155A1FDBF66848EA.title: "Iron Crown"
+	quest.155A1FDBF66848EA.quest_desc: ["Catch &eIron Crown&r (Paldea)."]
+	quest.754156291DFB92D9.title: "Legendary master"
+	quest.754156291DFB92D9.quest_desc: ["Every legendary and mythical on this list. Respect."]
+	quest.3A37369FC22AFB46.title: "Copycat blocks"
+	quest.3A37369FC22AFB46.quest_desc: ["&eCopycats+&r comes in many shapes (block, slab, stairs, beam, wall...) that copy the texture of any block.", "", "Right-click with the block you want to apply its texture. The Create wrench takes the texture back off."]
+	quest.3A45BF73DD8A9D13.title: "Copycat panels"
+	quest.3A45BF73DD8A9D13.quest_desc: ["Create itself has the &eCopycat Panel&r and &eCopycat Step&r: thin plates and steps that also copy textures. Great for window and roof details."]
+	quest.7C5C46F626B2192E.title: "Chisel"
+	quest.7C5C46F626B2192E.quest_desc: ["&eRechiseled&r turns one block into dozens of decorative variants.", "", "Put blocks in the chisel and pick the variant."]
+	quest.3E85594EE451FAA9.title: "Lamp posts and lights"
+	quest.3E85594EE451FAA9.quest_desc: ["Street lamps are in &eMacaw's Lights&r: Lamp Post, Street Lamp Post and Double Street Lamp Post.", "", "Tip: a Create train can carry lanterns and lamps on its wagons."]
+	quest.7B191B6961E00BA7.title: "Macaw's furniture"
+	quest.7B191B6961E00BA7.quest_desc: ["Doors, windows, bridges, roofs, fences and furniture in Minecraft style. Search &e@mcw&r in JEI to see everything."]
+	quest.58504585AB2C81E0.title: "A home that feels like home"
+	quest.58504585AB2C81E0.quest_desc: ["&eHandcrafted&r adds sofas, tables, plates, paintings and decorated beds.", "", "Many pieces are made at the crafting table with the mod's &eHammer&r."]
+	quest.59AF6572E0134910.title: "More furniture"
+	quest.59AF6572E0134910.quest_desc: ["&eAnother Furniture&r has curtains, shelves, benches, lamps and garden chairs."]
+	quest.307376D81A5F7E59.title: "Elevators"
+	quest.307376D81A5F7E59.quest_desc: ["Place an &eElevator&r above another one in the same column. Jump to go up, sneak to go down."]
+	quest.582CB2D0613131B6.title: "Construction Stick"
+	quest.582CB2D0613131B6.quest_desc: ["Aim at a block face and click: the whole wall or floor grows at once, using blocks from your inventory.", "", "Wood → copper → iron → diamond → netherite: the better the stick, the more blocks per click."]
+	quest.5E850CE3C39D932A.title: "Swap blocks"
+	quest.5E850CE3C39D932A.quest_desc: ["Apply the &eReplacement Template&r to the stick (at a smithing table) and it swaps placed blocks for another one, no need to break them one by one."]
+	quest.5107582CDF6BB99A.title: "Netherite Stick"
+	quest.5107582CDF6BB99A.quest_desc: ["The top-tier stick: a huge area per click and high durability.", "", "With the &eAngel Template&r it can even place blocks in mid-air."]
+	quest.1486A471D78EC140.title: "Mirrored building"
+	quest.1486A471D78EC140.quest_desc: ["&eEffortless Building&r mirrors and repeats what you build: make half a house and the other half appears.", "", "Open its menu by holding the modes key (check Controls)."]
+	quest.373355183AAD501B.title: "Building Gadget"
+	quest.373355183AAD501B.quest_desc: ["Places dozens of blocks at once. &eShift + right-click&r picks the block; the gadget menu changes shape and size."]
+	quest.7962390ABE2D3F41.title: "Exchanging Gadget"
+	quest.7962390ABE2D3F41.quest_desc: ["Swaps placed blocks for another one across an area."]
+	quest.747A0935373366FC.title: "Copy-Paste Gadget"
+	quest.747A0935373366FC.quest_desc: ["Copies a whole build and pastes it somewhere else."]
+	quest.7801EC1ADA637FB0.title: "The map"
+	quest.7801EC1ADA637FB0.quest_desc: ["&eJ&r opens the full map; the minimap sits in the corner.", "", "&eAlt+B&r creates a waypoint where you stand."]
+	quest.3B99136B9CEFD580.title: "Biome compass"
+	quest.3B99136B9CEFD580.quest_desc: ["&eNature's Compass&r points to any biome you choose. Great for finding a Pokémon's habitat."]
+	quest.3F0DF60AA15370AE.title: "Structure compass"
+	quest.3F0DF60AA15370AE.quest_desc: ["&eExplorer's Compass&r points to structures: villages, dungeons, gyms and monuments."]
+	quest.1AC04ED22ADE5D39.title: "Structure chests"
+	quest.1AC04ED22ADE5D39.quest_desc: ["Structure chests have &eloot per player&r: each friend opens their own.", "", "Watch out for chests that move: some are &cmimics&r guarding artifacts."]
+	quest.7004D57BE0205649.title: "Artifacts"
+	quest.7004D57BE0205649.quest_desc: ["Amulets, rings and other rare finds: the &eEverlasting Beef&r never runs out, plus speed boots, digging gloves and much more.", "", "Found in chests and mimics. Wear them in the accessory slots of your inventory."]
+	quest.75A402395C7ED746.title: "Horizon Gear"
+	quest.75A402395C7ED746.quest_desc: ["The heart of the Core. A Large Cogwheel goes twice through a Create &eassembly line&r: precision mechanism, Mekanism atomic alloy, Mekanism ultimate circuit, &eMoon Stone&r and a Spirited crystal.", "", "Check the steps in JEI."]
+	quest.36F36239C8285BF2.title: "The teeth: 8 badges"
+	quest.36F36239C8285BF2.quest_desc: ["One badge from each gym, one on each tooth of the gear."]
+	quest.300D9EAC7C2CAB98.title: "The rim: 12 Netherite"
+	quest.300D9EAC7C2CAB98.quest_desc: ["12 &5Netherite&r ingots for the Core rim.", "", "Every Master Ball also needs 3 Netherite ingots and a Nether Star."]
+	quest.116F8A869CB4A3A7.title: "The inner ring"
+	quest.116F8A869CB4A3A7.quest_desc: ["&62 singularities&r (AE2), &62 antimatter&r (Mekanism), &62 Ultimate Energy Cube&r (Mekanism) and &62 beacons&r."]
+	quest.5E77CE14ABF22F82.title: "The Pokémon pieces"
+	quest.5E77CE14ABF22F82.quest_desc: ["&64 Ability Patches&r and &64 Rare Candies&r from Cobblemon. Raids and shops are the best places to get them."]
+	quest.1F805CB41CC51CDC.title: "Crystals and Supremium"
+	quest.1F805CB41CC51CDC.quest_desc: ["&62 Nitro Crystals&r (Powah) and &62 Supremium blocks&r (Mystical Agriculture)."]
+	quest.33A6C7DCDDCEB37D.title: "The Gearlight Core"
+	quest.33A6C7DCDDCEB37D.quest_desc: ["Place &e45 Mechanical Crafters&r exactly in the JEI shape, all facing the same way. &cDo not put crafters in the empty spots&r.", "", "Connect neighbours with the &ewrench&r (click the edge between two crafters) until they form one group. Turn the arrows with the wrench so they all lead to the center crafter, put each piece in place and add rotation.", "", "When it is done, &6the whole server finds out&r. Place it at your base: it is the trophy of the pack."]
+	quest.1C4857178657003F.title: "Kitchen knife"
+	quest.1C4857178657003F.quest_desc: ["&eFarmer's Delight&r turns food into progression. Start with a &eKnife&r: it cuts grass for straw and seeds and is the cutting board tool."]
+	quest.3DF2A582A2FDABC8.title: "Cutting board"
+	quest.3DF2A582A2FDABC8.quest_desc: ["Put an item on the &eCutting Board&r and click with the knife: it slices meat, vegetables and even blocks."]
+	quest.7C93666BC71AAEDD.title: "New garden"
+	quest.7C93666BC71AAEDD.quest_desc: ["Look for &ewild tomatoes, cabbage, onions and rice&r around the world. Plant and harvest them for ingredients."]
+	quest.75F309023163B810.title: "Rich soil"
+	quest.75F309023163B810.quest_desc: ["&eOrganic Compost&r turns into &eRich Soil&r over time: crops grow faster on top of it."]
+	quest.1F8B2D47EFAEA65D.title: "Stove"
+	quest.1F8B2D47EFAEA65D.quest_desc: ["The &eStove&r heats pots and skillets and also cooks up to 6 items at once."]
+	quest.3212001928D4862F.title: "Cooking pot"
+	quest.3212001928D4862F.quest_desc: ["The &eCooking Pot&r on a stove makes soups and multi-ingredient dishes.", "", "&dWith Cobblemon:&r X-items, vitamins and some Pokémon medicine are now made in the pot."]
+	quest.1B4BBF7CEFE97E02.title: "First dish"
+	quest.1B4BBF7CEFE97E02.quest_desc: ["Make a &eBeef Stew&r. Real dishes fill more and give bonuses like &eComfort&r and &eNourishment&r."]
+	quest.3DFA14F4183F787F.title: "Feast"
+	quest.3DFA14F4183F787F.quest_desc: ["&eFeasts&r (roast chicken, stuffed pumpkin, glazed ham) are placed on the table and serve many portions. Perfect for the whole crew."]
+	quest.1095989B9338A5B6.title: "Automatic kitchen"
+	quest.1095989B9338A5B6.quest_desc: ["The &eSlice \\& Dice Slicer&r does the cutting board work by itself with Create rotation. Add belts for an automatic kitchen."]
+	quest.137DB4CEE10EEF23.title: "Sprinkler"
+	quest.137DB4CEE10EEF23.quest_desc: ["The &eSprinkler&r waters crops and speeds up growth. Fill it with water or liquid fertilizer."]
+	quest.5B6197C27D98BD70.title: "Botany Pots"
+	quest.5B6197C27D98BD70.quest_desc: ["Pots that grow any seed or sapling, no land needed. With a hopper below, they harvest on their own."]
+	quest.53278A76DE1736C6.title: "Inferium Essence"
+	quest.53278A76DE1736C6.quest_desc: ["&eMystical Agriculture&r grows resources: iron, diamond and much more.", "", "It all starts with Inferium, found as ore in the world."]
+	quest.729253060B7EC7F5.title: "Tier up"
+	quest.729253060B7EC7F5.quest_desc: ["Inferium → Prudentium → Tertium → Imperium → Supremium. Each tier grows better resources."]
+	quest.343A1BAAB19CFB06.title: "Supremium"
+	quest.343A1BAAB19CFB06.quest_desc: ["The top of Mystical Agriculture. The Gearlight Core needs &62 blocks&r."]
+	quest.7CAA378E00FB97CF.title: "Infinite stone"
+	quest.7CAA378E00FB97CF.quest_desc: ["&eCobblegen Galore&r generates stone, cobblestone and other blocks endlessly. Great for feeding machines."]
+	quest.1AA43247120B51EB.title: "Certus Quartz"
+	quest.1AA43247120B51EB.quest_desc: ["Grows in geodes. Put buds on charged quartz blocks for endless crystals."]
+	quest.74D7BE11140C8F6E.title: "Inscriber"
+	quest.74D7BE11140C8F6E.quest_desc: ["Makes processors. The press molds are found in meteorites."]
+	quest.12251F597D83B074.title: "ME Drive"
+	quest.12251F597D83B074.quest_desc: ["Holds storage cells. An ME network starts with a drive, a terminal and power."]
+	quest.1A3D93A456367783.title: "1k Storage Cell"
+	quest.1A3D93A456367783.quest_desc: ["The first storage cell. Then come 4k, 16k, 64k and 256k."]
+	quest.3914EBDECC40D123.title: "ME Controller"
+	quest.3914EBDECC40D123.quest_desc: ["Organizes big networks, with channels for many machines."]
+	quest.1C3CD97C7FCBE39D.title: "Pattern Provider"
+	quest.1C3CD97C7FCBE39D.quest_desc: ["With encoded patterns, the network crafts recipes on its own (autocrafting).", "", "&eExtendedAE&r and &eAdvancedAE&r add bigger, faster versions."]
+	quest.3A4674D7BBA2E41B.title: "Singularity"
+	quest.3A4674D7BBA2E41B.quest_desc: ["The &eMatter Cannon&r compresses items until they become a singularity.", "", "The Gearlight Core needs &62&r."]
+	quest.542FA809ABE88717.title: "Molecular assembler"
+	quest.542FA809ABE88717.quest_desc: ["With &epatterns&r and an assembler, your ME network starts crafting items by itself."]
+	quest.3F3AA5BBC6EE9370.title: "Crafting CPU"
+	quest.3F3AA5BBC6EE9370.quest_desc: ["Needed for autocrafting requests. More units = bigger and parallel jobs."]
+	quest.3D6D5D221E86502B.title: "Wireless terminal"
+	quest.3D6D5D221E86502B.quest_desc: ["Access all your storage from anywhere near an access point."]
+	quest.574EFC04D830CB00.title: "Charger"
+	quest.574EFC04D830CB00.quest_desc: ["Put &ecertus quartz&r in the charger (needs power) to get &echarged certus&r. Throw it into water with redstone and nether quartz to make &efluix&r."]
+	quest.344AB4A24937F4BB.title: "Fluix crystal"
+	quest.344AB4A24937F4BB.quest_desc: ["The base for cables, terminals and almost everything in AE2."]
+	quest.3D2E23160A4818B1.title: "Cables and channels"
+	quest.3D2E23160A4818B1.quest_desc: ["Normal cables carry &e8 channels&r; dense cables carry &e32&r. Every device (terminal, bus, drive) uses 1 channel.", "", "Without a controller the network handles 8 devices total. With a controller, build a \"tree\": dense in the middle, normal at the ends."]
+	quest.5CE141BC878CDC43.title: "Network power"
+	quest.5CE141BC878CDC43.quest_desc: ["The &eEnergy Acceptor&r takes FE (Powah, Mekanism, IE...) and powers the network. No power = everything shuts down."]
+	quest.5BC6527F1AEFCDC3.title: "Crafting terminal"
+	quest.5BC6527F1AEFCDC3.quest_desc: ["Shows every item in the network and has a built-in crafting grid that pulls ingredients straight from storage."]
+	quest.78DBFE8FB0352E5C.title: "Storage Bus"
+	quest.78DBFE8FB0352E5C.quest_desc: ["Attach it to a chest, drawer (Functional Storage) or barrel: its contents show up in the network without cells."]
+	quest.1FCBDBF59F084E31.title: "Import and export"
+	quest.1FCBDBF59F084E31.quest_desc: ["&eImport Bus&r pulls items from machines into the network; &eExport Bus&r pushes items from the network into machines. Use filter and speed cards."]
+	quest.74282305BAD58A7A.title: "Patterns"
+	quest.74282305BAD58A7A.quest_desc: ["In the &ePattern Encoding Terminal&r, encode recipes onto blank patterns. Crafting patterns go into the Molecular Assembler; processing patterns go into a Pattern Provider attached to the machine."]
+	quest.3A6125092B88C5D9.title: "ME Requester"
+	quest.3A6125092B88C5D9.quest_desc: ["Keeps a minimum stock: say \"always keep 64 of X\" and it asks the network to craft more when it runs low."]
+	quest.3D2E85CEAADF18C4.title: "P2P tunnels"
+	quest.3D2E85CEAADF18C4.quest_desc: ["An ME P2P tunnel carries &e32 channels&r through a single one: great to link floors or far rooms. Set it up with a Memory Card."]
+	quest.73B277CB09E38D5C.title: "Wireless Universal Terminal"
+	quest.73B277CB09E38D5C.quest_desc: ["From &eAE2 Wireless Terminals&r: crafting, patterns and more in one item. It can sit in an accessory slot (outside your inventory)."]
+	quest.5D182C1C183B90C5.title: "Infinite range"
+	quest.5D182C1C183B90C5.quest_desc: ["Put the &eQuantum Bridge Card&r in the wireless terminal: unlimited range, even across dimensions."]
+	quest.57ABAD843CB250C6.title: "Extended Pattern Provider"
+	quest.57ABAD843CB250C6.quest_desc: ["From &eExtendedAE&r: more pattern slots and several faces. Ideal for big autocrafting setups."]
+	quest.505967A3ED5938E7.title: "Andesite alloy"
+	quest.505967A3ED5938E7.quest_desc: ["The base of everything in Create. Mix andesite with iron or zinc."]
+	quest.559DFAB74C2E8C1F.title: "Cogs and shafts"
+	quest.559DFAB74C2E8C1F.quest_desc: ["Rotational force travels through shafts and cogs. A &ewater wheel&r or a &ewindmill&r generates it."]
+	quest.78789D8CB0EB181A.title: "Mechanical press"
+	quest.78789D8CB0EB181A.quest_desc: ["Presses ingots into sheets and, with a basin, compacts items."]
+	quest.5889D30FF183B3F7.title: "Mixer"
+	quest.5889D30FF183B3F7.quest_desc: ["With a basin below, mixes ingredients. With a blaze burner, makes brass."]
+	quest.192BAE9F564F9C55.title: "Brass"
+	quest.192BAE9F564F9C55.quest_desc: ["Copper + zinc in a heated mixer. Unlocks the advanced parts."]
+	quest.3DEF610B6CDF1239.title: "Precision mechanism"
+	quest.3DEF610B6CDF1239.quest_desc: ["Made on an &eassembly line&r: a belt that runs the item through several machines in sequence."]
+	quest.7430B7F100C466DA.title: "Mechanical Crafter"
+	quest.7430B7F100C466DA.quest_desc: ["Several crafters side by side form a giant crafting grid, up to &e9×9&r.", "", "This is how the &6Gearlight Core&r is assembled."]
+	quest.3553893813158149.title: "Crushing wheels"
+	quest.3553893813158149.quest_desc: ["They crush ore into &ecrushed ore&r: a much better yield than smelting it directly."]
+	quest.3F47D95F14025CF1.title: "Deployer"
+	quest.3F47D95F14025CF1.quest_desc: ["A robotic arm that uses items on its own: places blocks, applies parts, even hits mobs."]
+	quest.5AA4199EF6DE81BE.title: "Mechanical drill"
+	quest.5AA4199EF6DE81BE.quest_desc: ["On moving contraptions it becomes a miner. Combine with bearings and pistons."]
+	quest.78A9207C8536FA51.title: "Trains"
+	quest.78A9207C8536FA51.quest_desc: ["Tracks, a station and a train: move items and friends between distant bases."]
+	quest.3E4099A611BA2340.title: "Stress and power"
+	quest.3E4099A611BA2340.quest_desc: ["Every machine consumes &estress&r; every generator provides capacity. Use engineer's goggles to see the numbers. Higher speed = more consumption."]
+	quest.596DF8F0CB6C0D9A.title: "Belts and funnels"
+	quest.596DF8F0CB6C0D9A.quest_desc: ["Belts move items; funnels pull and push items in chests and machines. This is how the factory \"flows\"."]
+	quest.517BCA960FB44105.title: "Better furnaces"
+	quest.517BCA960FB44105.quest_desc: ["&eIron Furnaces&r has faster furnaces: iron, gold, diamond... all the way to netherite."]
+	quest.1118D69DFD4DE423.title: "Simple pipes"
+	quest.1118D69DFD4DE423.quest_desc: ["&ePipez&r move items, fluids and energy without fuss. Great early on."]
+	quest.186D573705DA56D5.title: "Energizing Orb"
+	quest.186D573705DA56D5.quest_desc: ["The heart of &ePowah&r: surrounding reflectors charge stronger and stronger crystals."]
+	quest.5E2AE7336D38DE43.title: "Nitro Crystal"
+	quest.5E2AE7336D38DE43.quest_desc: ["The strongest Powah crystal. The Gearlight Core needs &6a few&r."]
+	quest.77FE35FFB67FD746.title: "Fluid and energy pipes"
+	quest.77FE35FFB67FD746.quest_desc: ["&eFluid Pipe&r moves liquids; &eEnergy Pipe&r moves FE; &eUniversal Pipe&r moves everything (pricier)."]
+	quest.1AA1BC194652A5EA.title: "Pipez wrench"
+	quest.1AA1BC194652A5EA.quest_desc: ["With the &ewrench&r (Shift + click) you disconnect sides. Right-click a side touching a machine to configure that output."]
+	quest.549BF54DD6F14BA9.title: "Upgrades and filters"
+	quest.549BF54DD6F14BA9.quest_desc: ["Put upgrades (basic → ultimate) into a pipe output: more speed, &efilters&r by item/tag, redstone mode and distribution (nearest first, round robin...)."]
+	quest.378E8E42F2F3CB8B.title: "Osmium"
+	quest.378E8E42F2F3CB8B.quest_desc: ["Mekanism's metal. Found in the world as ore."]
+	quest.72DDF0DF180FFB9C.title: "Metallurgic Infuser"
+	quest.72DDF0DF180FFB9C.quest_desc: ["Makes steel, alloys and circuits. The first machine to build."]
+	quest.7C1C2976D540DB42.title: "Steel Casing"
+	quest.7C1C2976D540DB42.quest_desc: ["The base of Mekanism machines."]
+	quest.3BEEE2DA05342FED.title: "Enrichment Chamber"
+	quest.3BEEE2DA05342FED.quest_desc: ["Turns 1 ore into &e2 ingots&r. With more stages, up to 5."]
+	quest.747217FB28C9EFDE.title: "Real power"
+	quest.747217FB28C9EFDE.quest_desc: ["Hydrogen from electrolysis is &cnot profitable&r: it costs more than it makes.", "", "Use the &eGas-Burning Generator&r with &eethylene&r: that's Mekanism's good power."]
+	quest.5071D387361AB164.title: "Digital Miner"
+	quest.5071D387361AB164.quest_desc: ["Mines a huge area on its own, filtering only what you want."]
+	quest.7388E00D59AFF367.title: "Antimatter"
+	quest.7388E00D59AFF367.quest_desc: ["The end of the line: the &eSPS&r turns polonium into antimatter. Lots of power, lots of time.", "", "The Gearlight Core needs &62 pellets&r."]
+	quest.12A71ED3B943B883.title: "Quantum Entangloporter"
+	quest.12A71ED3B943B883.quest_desc: ["Moves &eitems, fluids, gases, energy and heat&r between two points, even across &edimensions&r.", "", "Two entangloporters on the same frequency are linked. Perfect for bringing ore back from the mining dimension."]
+	quest.3B6EE56450CA9D4E.title: "More Mekanism"
+	quest.3B6EE56450CA9D4E.quest_desc: ["&eMekanism Tools&r: osmium, steel and more tools and armor.", "&eMore Machines&r: new machines and faster versions.", "&eEvolved Mekanism&r: tiers beyond Ultimate, for those who want to go far."]
+	quest.515261D8B12A1A62.title: "Paxel"
+	quest.515261D8B12A1A62.quest_desc: ["Pickaxe, axe and shovel in one tool (Mekanism Tools). There is one for every material: bronze, steel, osmium, refined obsidian..."]
+	quest.5FDD21ADD40063D9.title: "Meka-Tool"
+	quest.5FDD21ADD40063D9.quest_desc: ["Mekanism's ultimate tool: mines everything, with speed, area and teleport modules."]
+	quest.52577E879BA19E5F.title: "3x ore"
+	quest.52577E879BA19E5F.quest_desc: ["&ePurification Chamber&r + oxygen: every ore becomes 3 ingots. Oxygen comes from the &eElectrolytic Separator&r (water)."]
+	quest.7D0F6F088F151C72.title: "4x ore"
+	quest.7D0F6F088F151C72.quest_desc: ["&eChemical Injection Chamber&r + hydrogen chloride: 4 ingots per ore."]
+	quest.33122C729905DE6A.title: "5x ore"
+	quest.33122C729905DE6A.quest_desc: ["&eChemical Dissolution Chamber&r + sulfuric acid, then washer, crystallizer and the rest of the line: 5 ingots per ore. The top tier."]
+	quest.72168E9F5CD57B41.title: "Factories"
+	quest.72168E9F5CD57B41.quest_desc: ["Use a &eFactory Installer&r on a machine to process several items at once (3, 5, 7 or 9 slots)."]
+	quest.1FAD1666ECE16BA9.title: "Drawers"
+	quest.1FAD1666ECE16BA9.quest_desc: ["&eFunctional Storage&r stores lots of one item in a drawer. Click to store and take."]
+	quest.1AECB7A267DAEF8C.title: "Drawer Controller"
+	quest.1AECB7A267DAEF8C.quest_desc: ["Links all drawers: store in one place and everything goes to the right drawer."]
+	quest.3A92010D8BC44441.title: "The group chest"
+	quest.3A92010D8BC44441.quest_desc: ["EnderStorage's &eEnder Chest&r is linked by a 3-color code, in &eany dimension&r.", "", "Same colors = same inventory. Agree on a code for the group."]
+	quest.1571BD2119876479.title: "Better backpack"
+	quest.1571BD2119876479.quest_desc: ["Upgrade the iron backpack to gold, diamond and netherite. Upgrades like &emagnet&r and &eauto-feeding&r are worth a lot."]
+	quest.1D7FC4C4B7F881E2.title: "Auto pickup"
+	quest.1D7FC4C4B7F881E2.quest_desc: ["Put a &ePickup Upgrade&r in your backpack and pick block types in its filter.", "", "Everything of those types you pick up goes &estraight into the backpack&r. Great for stone, dirt and ores."]
+	quest.52E20FBB417F582A.title: "Pocket villagers"
+	quest.52E20FBB417F582A.quest_desc: ["&eEasy Villagers&r lets you pick villagers up as items and use them in compact trading and farming blocks."]
+	quest.516B382C8EA9D0FB.title: "Trash can"
+	quest.516B382C8EA9D0FB.quest_desc: ["The &eTrash Can&r deletes items (and fluids/energy) sent into it. Pipe farm leftovers into it."]
+	quest.530C20371ADC9B90.title: "Inventory shortcuts"
+	quest.530C20371ADC9B90.quest_desc: ["&eMouse Tweaks&r: hold click and drag to spread items; scroll to move items.", "", "&eInventory Tweaks&r: when a tool breaks or a block stack runs out, your hand is refilled automatically. Middle click sorts chests."]
+	quest.1A3202E236A1D913.title: "Little helpers"
+	quest.1A3202E236A1D913.quest_desc: ["Right-click a ripe crop to harvest and replant it.", "", "Bridge by looking at the edge: &eBridging Mod&r places the block in front of you.", "", "JEI and creative search accept typos and names in Portuguese or English."]
+	quest.11789B93FEB450C5.title: "Ore-sight potions"
+	quest.11789B93FEB450C5.quest_desc: ["&ePotions Master&r adds potions that reveal nearby ores through walls. Start with the pestle and check recipes in JEI."]
+	quest.10754ACC052DCE18.title: "Hidden armor"
+	quest.10754ACC052DCE18.quest_desc: ["The inventory has &ecosmetic armor&r slots: what you put there is what others see, while your real armor stays hidden (but still protects you)."]
+	quest.1985013C4A18C293.title: "Pocket crafting"
+	quest.1985013C4A18C293.quest_desc: ["&eCrafting on a Stick&r puts a crafting table, anvil and more on a stick: use them anywhere."]
+	quest.145346E0C38C35B4.title: "Block generator"
+	quest.145346E0C38C35B4.quest_desc: ["&eCobblegen Galore&r generators make blocks on their own, no lava or water needed. They go from &6Copper&r to &5Netherite&r (Emerald is in between); higher tiers are faster.", "", "Check JEI for what each one makes. Great for infinite stone at the base and for feeding Create crushers."]
+	quest.125DF08D1E5D11E3.title: "Sleeping on the road"
+	quest.125DF08D1E5D11E3.quest_desc: ["The &eSleeping Bag&r (Comforts) skips the night without changing your respawn point, and the &eHammock&r lets you nap during the day. Great for long trips."]
+	quest.314FE1011230EDC0.title: "Simple storage"
+	quest.314FE1011230EDC0.quest_desc: ["&eTom's Simple Storage&r links many chests into one screen: an &eInventory Connector&r among the chests + a &eStorage Terminal&r. Great before AE2."]
+	quest.173BB0AE463CA032.title: "Server band"
+	quest.173BB0AE463CA032.quest_desc: ["&eImmersive Melodies&r adds a lute, flute, piano and more. Hold an instrument and pick a song (MIDI files work too): friends nearby hear it and can play along.", "", "And to rest: right-click a stair or slab to &esit&r."]
+	quest.71B1BA7163C083AD.title: "Be kind to the server"
+	quest.71B1BA7163C083AD.quest_desc: ["Mob farms and lots of mobs are what slows the server down the most.", "", "Prefer a few well-made farms and turn off what you are not using."]
+	quest.5E12D05249FAEA5E.title: "Modular Router"
+	quest.5E12D05249FAEA5E.quest_desc: ["A block that takes &emodules&r: break, place, pull, send items... Build compact farms in a single block."]
+	quest.5ADDE2F354BDA72D.title: "Breaker module"
+	quest.5ADDE2F354BDA72D.quest_desc: ["Breaks the block in front (direction is the configured face). With upgrades it becomes a cobble generator miner."]
+	quest.1490E5E128530BBA.title: "Sender module"
+	quest.1490E5E128530BBA.quest_desc: ["Sends the router's items to a chest, even far away (link it by clicking the chest). Combine with the breaker and the farm stores itself."]
+	quest.79D990C57ABBFE01.title: "PokéBike"
+	quest.79D990C57ABBFE01.quest_desc: ["A &ebicycle&r just like in the anime! There are 22 models and colors. Right-click to ride and pedal around the world."]
+	quest.5F4AF7314F17D20E.title: "Create trains"
+	quest.5F4AF7314F17D20E.quest_desc: ["&eCreate&r has real trains: tracks, stations and wagons you build yourself. Link your friends' bases!"]
+	quest.3D50D2A347D7DBA8.title: "Camera"
+	quest.3D50D2A347D7DBA8.quest_desc: ["The Exposure &eCamera&r takes real photos: load film, shoot, develop in the &eLightroom&r and hang it in a photograph frame.", "", "The &eInterplanar Projector&r prints images from your PC onto a photo."]
+	quest.3A73B176B83A278F.title: "Projector"
+	quest.3A73B176B83A278F.quest_desc: ["The &eSlideshow Projector&r shows an image from the internet at any size: paste the link (for example, from a Discord image). Great for shop signs!"]
+	quest.1FE197B648AB79FB.title: "Pokédollars and shops"
+	quest.1FE197B648AB79FB.quest_desc: ["&eCobbleDollars&r adds money: you earn it by winning battles and spend or sell it at &emerchants&r.", "", "You can even build your own Pokémart in town!"]
+}
