@@ -1,12 +1,12 @@
 name = "Cobble Gearlight: Journeys & Horizons"
 author = "Piedro404"
-version = "1.0.5"
+version = "1.0.4"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "a8100543ccd1ddb6b53c80228e4cc89ffeffbf6eb175de37a0f57a8e41aff55f"
+hash = "45043fcb32a902cdba6cadc3209e5ad9e675691b95330ab7587f1582ebf8ff53"
 
 [versions]
 minecraft = "1.21.1"
