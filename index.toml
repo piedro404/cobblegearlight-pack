@@ -313,6 +313,10 @@ file = "kubejs/server_scripts/progressao.js"
 hash = "5c672abcd3d66669e6ba5c0d216c90ab5635e2c50e1b781681250ec354db985d"
 
 [[files]]
+file = "kubejs/server_scripts/recipe_conflicts_fix.js"
+hash = "de70ff73ad3588018e6531aa5fc5da1352fe018d85030631cfcdf8e5fb04f151"
+
+[[files]]
 file = "kubejs/server_scripts/sem_mobs_vanilla.js"
 hash = "71f57c0067625853e621fb810926c2db1c248e92484e905c6a8ce1f99bfb45a6"
 
