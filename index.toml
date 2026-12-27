@@ -293,8 +293,16 @@ file = "kubejs/data/rctmod/loot_table/trainers/single/leader_sabrina_01a4.json"
 hash = "d9d803c023104e24f2d6ac496980461e61c0f789bc4ea19d5662d3878b5d58c0"
 
 [[files]]
+file = "kubejs/data/slide_show/loot_table/blocks/projector.json"
+hash = "614ede934cf09c76ada91b0186b10f57c947755f9e6826ccd86ed75efd4cc6b7"
+
+[[files]]
 file = "kubejs/server_scripts/boas_vindas_e_kit.js"
 hash = "3caaa4a06293e546ccff28f3095178072a9d7de382a19dd8f1858559a7e0b588"
+
+[[files]]
+file = "kubejs/server_scripts/missing_recipes_fix.js"
+hash = "ae5f0fb55bb2d6da12ed1974150dc24e69751b7b077caa2e07097952e0868f10"
 
 [[files]]
 file = "kubejs/server_scripts/nucleo_gearlight_receitas.js"
@@ -307,6 +315,10 @@ hash = "5c672abcd3d66669e6ba5c0d216c90ab5635e2c50e1b781681250ec354db985d"
 [[files]]
 file = "kubejs/server_scripts/sem_mobs_vanilla.js"
 hash = "71f57c0067625853e621fb810926c2db1c248e92484e905c6a8ce1f99bfb45a6"
+
+[[files]]
+file = "kubejs/server_scripts/slideshow_projector.js"
+hash = "679df139bd380facd0d4fe5b8ebbf1633cd218ccd7bc67dced58326a7c511c0f"
 
 [[files]]
 file = "kubejs/startup_scripts/capturas.js"
