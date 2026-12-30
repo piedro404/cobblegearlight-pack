@@ -13,7 +13,7 @@
 	chapter.50389C01DCBE8663.title: "Furniture \\& Decoration"
 	chapter.7AB2E3633D2B57EE.title: "The Journey"
 	chapter.5A43B91CC1F8048D.title: "Breeding"
-	chapter.3BE8836E521F2F10.title: "Gyms \\& Legendaries"
+	chapter.3BE8836E521F2F10.title: "Raids \\& Legendaries"
 	chapter.1C78C21E0DEA05E0.title: "Legendaries (optional)"
 	chapter.785218F60732C2D6.title: "Create"
 	chapter.7F12CDAC03CC7766.title: "Mekanism"
@@ -51,32 +51,12 @@
 	quest.7210D93FC7784351.quest_desc: ["A parent holding a &eDestiny Knot&r passes 5 of the 6 &eIVs&r to the baby.", "", "This is the road to the perfect Pokémon."]
 	quest.3FB259BECEAF9C9C.title: "Shiny hunting"
 	quest.3FB259BECEAF9C9C.quest_desc: ["Breeding lots of eggs raises your shiny odds. Shiny spotted? It shows up in chat!"]
-	quest.3378DAE6EE6A9AB4.title: "The gyms"
-	quest.3378DAE6EE6A9AB4.quest_desc: ["Kanto gyms (plus Blackthorn) appear around the world. Beat the leader to earn their &ebadge&r.", "", "&eExplorer's Compass&r helps you find them. Bring a balanced team!"]
-	quest.73A8410C0270544D.title: "The 8 badges"
-	quest.73A8410C0270544D.quest_desc: ["Collect the &e8 badges&r: Boulder, Cascade, Thunder, Rainbow, Soul, Marsh, Volcano and Rising. They are the &68 teeth&r of the Gearlight Core."]
 	quest.78609694DE475203.title: "Raids"
 	quest.78609694DE475203.quest_desc: ["Raid dens hold strong Pokémon. Bring the group to beat them and earn rare rewards."]
 	quest.18D39AE0CC5FACB0.title: "Mega Evolution"
 	quest.18D39AE0CC5FACB0.quest_desc: ["With the &eKey Stone&r and the right &emega stone&r on your Pokémon, press &eY&r in battle."]
 	quest.31062D4EF6249B6C.title: "Legendary monuments"
 	quest.31062D4EF6249B6C.quest_desc: ["Monuments around the world ask for special items to summon a legendary. Read the signs and explore together."]
-	quest.7AF76DFADFB94E61.title: "Boulder Badge"
-	quest.7AF76DFADFB94E61.quest_desc: ["Beat &eBrock&r at the gym to earn the Boulder Badge."]
-	quest.7F7BA8C360A944FE.title: "Cascade Badge"
-	quest.7F7BA8C360A944FE.quest_desc: ["Beat &eMisty&r at the gym to earn the Cascade Badge."]
-	quest.7ABEE8FB8850B24F.title: "Thunder Badge"
-	quest.7ABEE8FB8850B24F.quest_desc: ["Beat &eLt. Surge&r at the gym to earn the Thunder Badge."]
-	quest.1C293ECD16BEBD7B.title: "Rainbow Badge"
-	quest.1C293ECD16BEBD7B.quest_desc: ["Beat &eErika&r at the gym to earn the Rainbow Badge."]
-	quest.7E6008E1DCB3849C.title: "Soul Badge"
-	quest.7E6008E1DCB3849C.quest_desc: ["Beat &eKoga&r at the gym to earn the Soul Badge."]
-	quest.1DBACB9EB9FA4903.title: "Marsh Badge"
-	quest.1DBACB9EB9FA4903.quest_desc: ["Beat &eSabrina&r at the gym to earn the Marsh Badge."]
-	quest.323A92A492C8C2C9.title: "Volcano Badge"
-	quest.323A92A492C8C2C9.quest_desc: ["Beat &eBlaine&r at the gym to earn the Volcano Badge."]
-	quest.5391A58CC24DC2BF.title: "Rising Badge"
-	quest.5391A58CC24DC2BF.quest_desc: ["Beat &eClair&r at the gym to earn the Rising Badge."]
 	quest.1C2670F7441ADE28.title: "First catches"
 	quest.1C2670F7441ADE28.quest_desc: ["Weaken the Pokémon in battle and throw the Poké Ball with &eR&r... or click with the ball in hand.", "", "Status like sleep and paralysis raise the catch rate."]
 	quest.52DAE4DD5353816C.title: "Great Ball"
@@ -382,15 +362,15 @@
 	quest.3B99136B9CEFD580.title: "Biome compass"
 	quest.3B99136B9CEFD580.quest_desc: ["&eNature's Compass&r points to any biome you choose. Great for finding a Pokémon's habitat."]
 	quest.3F0DF60AA15370AE.title: "Structure compass"
-	quest.3F0DF60AA15370AE.quest_desc: ["&eExplorer's Compass&r points to structures: villages, dungeons, gyms and monuments."]
+	quest.3F0DF60AA15370AE.quest_desc: ["&eExplorer's Compass&r points to structures: villages, dungeons and monuments."]
 	quest.1AC04ED22ADE5D39.title: "Structure chests"
 	quest.1AC04ED22ADE5D39.quest_desc: ["Structure chests have &eloot per player&r: each friend opens their own.", "", "Watch out for chests that move: some are &cmimics&r guarding artifacts."]
 	quest.7004D57BE0205649.title: "Artifacts"
 	quest.7004D57BE0205649.quest_desc: ["Amulets, rings and other rare finds: the &eEverlasting Beef&r never runs out, plus speed boots, digging gloves and much more.", "", "Found in chests and mimics. Wear them in the accessory slots of your inventory."]
 	quest.75A402395C7ED746.title: "Horizon Gear"
 	quest.75A402395C7ED746.quest_desc: ["The heart of the Core. A Large Cogwheel goes twice through a Create &eassembly line&r: precision mechanism, Mekanism atomic alloy, Mekanism ultimate circuit, &eMoon Stone&r and a Spirited crystal.", "", "Check the steps in JEI."]
-	quest.36F36239C8285BF2.title: "The teeth: 8 badges"
-	quest.36F36239C8285BF2.quest_desc: ["One badge from each gym, one on each tooth of the gear."]
+	quest.36F36239C8285BF2.title: "The teeth: 8 evolution stones"
+	quest.36F36239C8285BF2.quest_desc: ["Eight different evolution stones (fire, water, thunder, leaf, ice, dusk, dawn and shiny), one on each tooth of the gear."]
 	quest.300D9EAC7C2CAB98.title: "The rim: 12 Netherite"
 	quest.300D9EAC7C2CAB98.quest_desc: ["12 &5Netherite&r ingots for the Core rim.", "", "Every Master Ball also needs 3 Netherite ingots and a Nether Star."]
 	quest.116F8A869CB4A3A7.title: "The inner ring"

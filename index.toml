@@ -58,7 +58,7 @@ hash = "e29abcf0ea21f8dd15fd418cd0539224e03cdd0e6eff2133552f408a153e086e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cob_ginasios.snbt"
-hash = "ba71a5d01823766a35a2df1a8afe99c369cb448f397849144da5480ba2534b0d"
+hash = "1572fc29f28374a948bd132ce5f1acefb36aa54b3778ef97897bf6c469e9d6e7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cob_jornada.snbt"
@@ -130,11 +130,11 @@ hash = "49d080c8047d2d19bd5a6f113bba730022dcde786c15ceeb4e258143594b5373"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "3908d549f31dd8f0d67d0081f68a5dd4f53cd05af3e69e2424cc2833cf743715"
+hash = "2ded66544a6113b22a08de3052b64d6bf42cec52e3c9d97fd1e11275fbdd9b91"
 
 [[files]]
 file = "config/ftbquests/quests/lang/pt_br.snbt"
-hash = "519af5b81625b8b185ea19f3dcfb3df358881b54c1b452e850d4421438b7a6e9"
+hash = "55bbe8493548de5fc1111022aa12a45a99fb2f416b970a56db10fcb64210190c"
 
 [[files]]
 file = "config/iris.properties"
@@ -261,38 +261,6 @@ file = "kubejs/data/gearlight/neoforge/biome_modifier/sem_mobs_vanilla.json"
 hash = "f9678239520207b16fcd2046ec585d50b66cf08afd4001b9c9269956ecedf7e8"
 
 [[files]]
-file = "kubejs/data/rctmod/loot_table/trainers/single/leader_blaine_01a3.json"
-hash = "6b80c998ae52b3c9e0ae32b7eaed67d752fe6ad6881fe8271ab17883804f6767"
-
-[[files]]
-file = "kubejs/data/rctmod/loot_table/trainers/single/leader_brock_019e.json"
-hash = "8310b20de9cc2bc6eb1190e89aa6a288458f459d820542a8aaccb76236827989"
-
-[[files]]
-file = "kubejs/data/rctmod/loot_table/trainers/single/leader_clair_004a.json"
-hash = "1b52254e89de224082648069788ecc46277cc84dfae3807f1966d6260d87e4b2"
-
-[[files]]
-file = "kubejs/data/rctmod/loot_table/trainers/single/leader_erika_01a1.json"
-hash = "af8e8abd78315a70a9c584c15a94cf0183abe0708db5089d7fd393f634a58b72"
-
-[[files]]
-file = "kubejs/data/rctmod/loot_table/trainers/single/leader_koga_01a2.json"
-hash = "951ccd414268fe967d0444d481d34f9dfdcd4cd3b1de8e9525c78ba1b3b6d009"
-
-[[files]]
-file = "kubejs/data/rctmod/loot_table/trainers/single/leader_lt_surge_01a0.json"
-hash = "e867d9b8306eaefe1af5542e76f21bef3fb5b4da6c0f50ebc09855d3a08148ae"
-
-[[files]]
-file = "kubejs/data/rctmod/loot_table/trainers/single/leader_misty_019f.json"
-hash = "3341bbb757e98c29317adb6e88456a21a821a8d3e8e249e122a2a14e30f2bec1"
-
-[[files]]
-file = "kubejs/data/rctmod/loot_table/trainers/single/leader_sabrina_01a4.json"
-hash = "d9d803c023104e24f2d6ac496980461e61c0f789bc4ea19d5662d3878b5d58c0"
-
-[[files]]
 file = "kubejs/data/slide_show/loot_table/blocks/projector.json"
 hash = "614ede934cf09c76ada91b0186b10f57c947755f9e6826ccd86ed75efd4cc6b7"
 
@@ -306,7 +274,7 @@ hash = "ae5f0fb55bb2d6da12ed1974150dc24e69751b7b077caa2e07097952e0868f10"
 
 [[files]]
 file = "kubejs/server_scripts/nucleo_gearlight_receitas.js"
-hash = "978ef364b8925c0975bf604b2258a895019a30b80f9500a72ec971e300381870"
+hash = "cc79622f43892e3028a2dc97ebbd5b67f29dee7dfe738e025e81f16330670d8a"
 
 [[files]]
 file = "kubejs/server_scripts/progressao.js"
@@ -491,16 +459,6 @@ metafile = true
 [[files]]
 file = "mods/cobblegengalore-1-21-1-0-2-9.pw.toml"
 hash = "487f5ebee8fc161ba5d46dc26ff772d6333c36ca31edc34f51507a47c23233a6"
-metafile = true
-
-[[files]]
-file = "mods/cobblemon-battle-extras-neoforge-1-13-47.pw.toml"
-hash = "e35326095c49148d764515c5b5ef90391a8f75673b15ffc30f4855fa03fb4d08"
-metafile = true
-
-[[files]]
-file = "mods/cobblemon-battle-tower-neoforge-1-11-24.pw.toml"
-hash = "d0ba55b792fb77580764bed665ccb0a6dc25cdd2b4ab77de6b120bdb790b16ec"
 metafile = true
 
 [[files]]
@@ -1106,21 +1064,6 @@ metafile = true
 [[files]]
 file = "mods/puzzleslib-v21-1-66-mc1-21-1-neoforge.pw.toml"
 hash = "7834e6efbf435a90bd5cce335abb21df1159828931633fd18826874906cd003f"
-metafile = true
-
-[[files]]
-file = "mods/radical-gyms-structures-rgs.pw.toml"
-hash = "b469d2c8a27f71f5f8816f58da085ff4f8dfed8457fc18ee17d5b2afa1fc9c71"
-metafile = true
-
-[[files]]
-file = "mods/rctapi-neoforge-1-21-1-0-16-2-beta.pw.toml"
-hash = "a8dc8164fd7b74a983b76b5adacbfece44a536bc139b8c1935d0917850381be2"
-metafile = true
-
-[[files]]
-file = "mods/rctmod-neoforge-1-21-1-0-19-2-beta.pw.toml"
-hash = "44fd4d761b65ba54052b8bc2fb87715c7f252878ca84f2f2b6706bf827ef3c83"
 metafile = true
 
 [[files]]

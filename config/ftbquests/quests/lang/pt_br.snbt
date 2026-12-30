@@ -13,7 +13,7 @@
 	chapter.50389C01DCBE8663.title: "Móveis e decoração"
 	chapter.7AB2E3633D2B57EE.title: "A jornada"
 	chapter.5A43B91CC1F8048D.title: "Criação"
-	chapter.3BE8836E521F2F10.title: "Ginásios e lendários"
+	chapter.3BE8836E521F2F10.title: "Raids e lendários"
 	chapter.1C78C21E0DEA05E0.title: "Lendários (opcional)"
 	chapter.785218F60732C2D6.title: "Create"
 	chapter.7F12CDAC03CC7766.title: "Mekanism"
@@ -51,32 +51,12 @@
 	quest.7210D93FC7784351.quest_desc: ["Um dos pais segurando o &eDestiny Knot&r passa 5 dos 6 &eIVs&r para o filhote.", "", "É o caminho para o Pokémon perfeito."]
 	quest.3FB259BECEAF9C9C.title: "Caça aos shiny"
 	quest.3FB259BECEAF9C9C.quest_desc: ["Criar muitos ovos aumenta suas chances de shiny. Shiny avistado aparece no chat!"]
-	quest.3378DAE6EE6A9AB4.title: "Os ginásios"
-	quest.3378DAE6EE6A9AB4.quest_desc: ["Ginásios de Kanto (e o de Blackthorn) aparecem pelo mundo. Vença o líder para ganhar a &einsígnia&r dele.", "", "A &eExplorer's Compass&r ajuda a achar. Leve uma equipe equilibrada!"]
-	quest.73A8410C0270544D.title: "As 8 insígnias"
-	quest.73A8410C0270544D.quest_desc: ["Junte as &e8 insígnias&r: Rocha, Cascata, Trovão, Arco-íris, Alma, Pântano, Vulcão e Ascensão. Elas são os &68 dentes&r do Núcleo Gearlight."]
 	quest.78609694DE475203.title: "Raids"
 	quest.78609694DE475203.quest_desc: ["Tocas de raid têm Pokémon fortes. Juntem o grupo para derrotar e ganhar recompensas raras."]
 	quest.18D39AE0CC5FACB0.title: "Mega Evolução"
 	quest.18D39AE0CC5FACB0.quest_desc: ["Com a &eKey Stone&r e a &emega pedra&r certa no Pokémon, aperte &eY&r na batalha."]
 	quest.31062D4EF6249B6C.title: "Monumentos lendários"
 	quest.31062D4EF6249B6C.quest_desc: ["Monumentos pelo mundo pedem itens especiais para invocar um lendário. Leiam as placas e explorem juntos."]
-	quest.7AF76DFADFB94E61.title: "Insígnia Rocha"
-	quest.7AF76DFADFB94E61.quest_desc: ["Vença &eBrock&r no ginásio e receba a insígnia Rocha."]
-	quest.7F7BA8C360A944FE.title: "Insígnia Cascata"
-	quest.7F7BA8C360A944FE.quest_desc: ["Vença &eMisty&r no ginásio e receba a insígnia Cascata."]
-	quest.7ABEE8FB8850B24F.title: "Insígnia Trovão"
-	quest.7ABEE8FB8850B24F.quest_desc: ["Vença &eLt. Surge&r no ginásio e receba a insígnia Trovão."]
-	quest.1C293ECD16BEBD7B.title: "Insígnia Arco-íris"
-	quest.1C293ECD16BEBD7B.quest_desc: ["Vença &eErika&r no ginásio e receba a insígnia Arco-íris."]
-	quest.7E6008E1DCB3849C.title: "Insígnia Alma"
-	quest.7E6008E1DCB3849C.quest_desc: ["Vença &eKoga&r no ginásio e receba a insígnia Alma."]
-	quest.1DBACB9EB9FA4903.title: "Insígnia Pântano"
-	quest.1DBACB9EB9FA4903.quest_desc: ["Vença &eSabrina&r no ginásio e receba a insígnia Pântano."]
-	quest.323A92A492C8C2C9.title: "Insígnia Vulcão"
-	quest.323A92A492C8C2C9.quest_desc: ["Vença &eBlaine&r no ginásio e receba a insígnia Vulcão."]
-	quest.5391A58CC24DC2BF.title: "Insígnia Ascensão"
-	quest.5391A58CC24DC2BF.quest_desc: ["Vença &eClair&r no ginásio e receba a insígnia Ascensão."]
 	quest.1C2670F7441ADE28.title: "Primeiras capturas"
 	quest.1C2670F7441ADE28.quest_desc: ["Enfraqueça o Pokémon em batalha e jogue a Poké Ball com &eR&r... ou clique com a bola na mão.", "", "Status como sono e paralisia aumentam a chance."]
 	quest.52DAE4DD5353816C.title: "Great Ball"
@@ -382,15 +362,15 @@
 	quest.3B99136B9CEFD580.title: "Bússola de biomas"
 	quest.3B99136B9CEFD580.quest_desc: ["A &eNature's Compass&r aponta para o bioma que você escolher. Ótima para achar o habitat de um Pokémon."]
 	quest.3F0DF60AA15370AE.title: "Bússola de estruturas"
-	quest.3F0DF60AA15370AE.quest_desc: ["A &eExplorer's Compass&r aponta para estruturas: vilas, masmorras, ginásios e monumentos."]
+	quest.3F0DF60AA15370AE.quest_desc: ["A &eExplorer's Compass&r aponta para estruturas: vilas, masmorras e monumentos."]
 	quest.1AC04ED22ADE5D39.title: "Baús de estrutura"
 	quest.1AC04ED22ADE5D39.quest_desc: ["Baús de estruturas têm loot &eseparado por jogador&r: cada amigo abre o seu.", "", "Cuidado com baús que se mexem: alguns são &cmímicos&r e guardam artefatos."]
 	quest.7004D57BE0205649.title: "Artefatos"
 	quest.7004D57BE0205649.quest_desc: ["Amuletos, anéis e outras raridades: o &eBife Infinito&r nunca acaba, há botas de velocidade, luvas de mineração e muito mais.", "", "Aparecem em baús e em mímicos. Use nos espaços de acessório do inventário."]
 	quest.75A402395C7ED746.title: "Engrenagem do Horizonte"
 	quest.75A402395C7ED746.quest_desc: ["O centro do Núcleo. Uma Large Cogwheel passa 2 vezes por uma &elinha de montagem&r do Create: mecanismo de precisão, liga atômica do Mekanism, circuito final do Mekanism, &ePedra da Lua&r e cristal Spirited.", "", "Veja os passos no JEI."]
-	quest.36F36239C8285BF2.title: "Os dentes: 8 insígnias"
-	quest.36F36239C8285BF2.quest_desc: ["Uma insígnia de cada ginásio, uma em cada dente da engrenagem."]
+	quest.36F36239C8285BF2.title: "Os dentes: 8 pedras de evolução"
+	quest.36F36239C8285BF2.quest_desc: ["Oito pedras de evolução diferentes (fogo, água, trovão, folha, gelo, crepúsculo, alvorada e brilho), uma em cada dente da engrenagem."]
 	quest.300D9EAC7C2CAB98.title: "O aro: 12 Netheritas"
 	quest.300D9EAC7C2CAB98.quest_desc: ["12 barras de &5Netherita&r no aro do Núcleo.", "", "Cada Master Ball também leva 3 barras de Netherita e uma Nether Star."]
 	quest.116F8A869CB4A3A7.title: "O anel interno"

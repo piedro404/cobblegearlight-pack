@@ -2,18 +2,17 @@
 // Ajuste fácil: troque itens e quantidades aqui em cima. Se algum item não existir,
 // a receita NÃO é registrada e o motivo aparece no log (logs/kubejs/server.log).
 
-// Insígnias de ginásio (PKGBadges), uma em cada dente.
-// Os 8 líderes do Radical Gyms entregam a insígnia ao serem derrotados
-// (tabelas de drop em kubejs/data/rctmod/loot_table/trainers/single/).
+// Dentes da engrenagem: 8 pedras de evolução diferentes.
+// (Antes eram as insígnias dos ginásios; o Radical Gyms e o RCT saíram do pack na 1.0.5.)
 const INSIGNIAS = [
-  'pkgbadges:the_boulder_badge',   // Brock   - Pewter
-  'pkgbadges:the_cascade_badge',   // Misty   - Cerulean
-  'pkgbadges:the_thunder_badge',   // Lt. Surge - Vermilion
-  'pkgbadges:the_rainbow_badge',   // Erika   - Celadon
-  'pkgbadges:the_soul_badge',      // Koga    - Fuchsia
-  'pkgbadges:the_marsh_badge',     // Sabrina - Saffron
-  'pkgbadges:the_volcano_badge',   // Blaine  - Cinnabar
-  'pkgbadges:the_rising_badge'     // Clair   - Blackthorn
+  'cobblemon:fire_stone',
+  'cobblemon:water_stone',
+  'cobblemon:thunder_stone',
+  'cobblemon:leaf_stone',
+  'cobblemon:ice_stone',
+  'cobblemon:dusk_stone',
+  'cobblemon:dawn_stone',
+  'cobblemon:shiny_stone'
 ]
 
 const PECAS = {
@@ -30,7 +29,7 @@ const PECAS = {
   E: 'kubejs:engrenagem_do_horizonte'               // centro
 }
 
-// 9x9 em formato de engrenagem. Dígitos 1-8 = insígnias (dentes).
+// 9x9 em formato de engrenagem. Dígitos 1-8 = pedras de evolução (dentes).
 const PADRAO = [
   '    1    ',
   '  8AMA2  ',
